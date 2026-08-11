@@ -99,14 +99,22 @@
 
 .lightbox-close {
     position: absolute;
-    top: -40px;
-    right: 0;
+    top: 15px;
+    right: 15px;
     color: var(--white);
-    font-size: 2.5rem;
+    font-size: 1.8rem;
     cursor: pointer;
-    background: transparent;
-    border: none;
+    background: rgba(0, 0, 0, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     line-height: 1;
+    z-index: 10005;
+    transition: var(--transition);
 }
 
 .lightbox-caption {
@@ -159,7 +167,10 @@
     }
 
     .lightbox-close {
-        top: -45px;
-        font-size: 2.2rem;
+        top: 10px;
+        right: 10px;
+        font-size: 1.6rem;
+        width: 38px;
+        height: 38px;
     }
 }

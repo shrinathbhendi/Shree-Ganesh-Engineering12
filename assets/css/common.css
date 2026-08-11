@@ -415,21 +415,27 @@ ul {
 
 .nav-toggle {
     display: none;
+    position: relative;
+    width: 28px;
+    height: 22px;
     flex-direction: column;
-    gap: 6px;
+    justify-content: space-between;
+    align-items: center;
     cursor: pointer;
     border: none;
     background: transparent;
-    padding: 4px;
+    padding: 0;
+    z-index: 1001;
 }
 
 .nav-toggle span {
     display: block;
-    width: 25px;
+    width: 26px;
     height: 3px;
     background-color: var(--primary-dark-red);
     border-radius: 2px;
-    transition: var(--transition);
+    transition: transform 0.3s ease-in-out, opacity 0.3s ease-in-out, background-color 0.3s ease-in-out;
+    transform-origin: center;
 }
 
 /* SUBPAGE BREADCRUMBS & HEADERS */
@@ -878,15 +884,16 @@ html, body {
     }
     
     .nav-toggle.active span:nth-child(1) {
-        transform: rotate(45deg) translate(6px, 6px);
+        transform: translateY(9.5px) rotate(45deg);
     }
     
     .nav-toggle.active span:nth-child(2) {
         opacity: 0;
+        transform: scaleX(0);
     }
     
     .nav-toggle.active span:nth-child(3) {
-        transform: rotate(-45deg) translate(6px, -7px);
+        transform: translateY(-9.5px) rotate(-45deg);
     }
 }
 
