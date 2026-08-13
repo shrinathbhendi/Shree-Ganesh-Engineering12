@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Clients Reviews | Shree Ganesh Engineering Pune</title>
+    <meta name="description" content="Discover our commercial client partnerships, testimonials, and industry track record across dairy processing, pharma, chemical storage, and UHV vacuum engineering.">
+    <!-- Google Fonts & FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/common.css">
+    <style>
+        /* CLIENT PAGE SPECIFIC STYLES */
+        .client-stats-section {
+            background: linear-gradient(135deg, var(--primary-red, #b3001e) 0%, #7a0014 100%);
+            color: #ffffff;
+            padding: 65px 0;
+            position: relative;
+            overflow: hidden;
+            box-shadow: inset 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .client-stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+            text-align: center;
+        }
+
+        .stat-card {
+            background: rgba(255, 255, 255, 0.12);
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            border-radius: 16px;
+            padding: 32px 20px;
+            backdrop-filter: blur(10px);
+            transition: transform 0.3s ease, background 0.3s ease, border-color 0.3s ease;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-6px);
+            background: rgba(255, 255, 255, 0.22);
+            border-color: #ffffff;
+        }
+
+        .stat-number {
+            font-size: 2.8rem;
+            font-weight: 900;
+            color: #ffffff;
+            margin-bottom: 8px;
+            font-family: var(--font-heading, sans-serif);
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        .stat-label {
+            font-size: 0.95rem;
+            color: rgba(255, 255, 255, 0.92);
+            font-weight: 600;
+        }
+
+        .industries-section {
+            padding: 80px 0;
+            background-color: #f8fafc;
+        }
+
+        .industries-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+            margin-top: 40px;
+        }
+
+        .industry-card {
+            background: #ffffff;
+            border-radius: 16px;
+            padding: 35px 25px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            border: 1px solid #e2e8f0;
+            transition: all 0.35s ease;
+            text-align: center;
+        }
+
+        .industry-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+            border-color: var(--primary-red, #b3001e);
+        }
+
+        .industry-icon {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            background: rgba(179, 0, 30, 0.1);
+            color: var(--primary-red, #b3001e);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            margin: 0 auto 20px auto;
+            transition: all 0.35s ease;
+        }
+
+        .industry-card:hover .industry-icon {
+            background: var(--primary-red, #b3001e);
+            color: #ffffff;
+            transform: scale(1.1);
+        }
+
+        .industry-title {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: #0f172a;
+            margin-bottom: 12px;
+        }
+
+        .industry-desc {
+            font-size: 0.9rem;
+            color: #64748b;
+            line-height: 1.6;
+        }
+
+        /* REVIEWS GRID STYLES FOR CLIENT PAGE */
+        .client-reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+            margin-top: 45px;
+        }
+
+        .client-review-card {
+            background: #ffffff;
+            border-radius: 18px;
+            padding: 32px 26px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+            border: 1px solid #e2e8f0;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            position: relative;
+            transition: all 0.35s ease;
+        }
+
+        .client-review-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+            border-color: rgba(179, 0, 30, 0.3);
+        }
+
+        .review-header-info {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 20px;
+        }
+
+        .client-avatar-circle {
+            width: 54px;
+            height: 54px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary-red, #b3001e) 0%, #ff4d6d 100%);
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.4rem;
+            flex-shrink: 0;
+            box-shadow: 0 6px 16px rgba(179, 0, 30, 0.3);
+        }
+
+        .client-meta h4 {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #0f172a;
+            margin: 0 0 4px 0;
+        }
+
+        .client-meta p {
+            font-size: 0.85rem;
+            color: #64748b;
+            margin: 0;
+        }
+
+        .client-stars {
+            color: #f59e0b;
+            font-size: 0.95rem;
+            margin-bottom: 14px;
+            display: flex;
+            gap: 4px;
+        }
+
+        .client-quote {
+            font-size: 0.98rem;
+            color: #334155;
+            line-height: 1.7;
+            font-style: italic;
+            margin-bottom: 20px;
+        }
+
+        .client-badge-tag {
+            display: inline-block;
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 5px 14px;
+            border-radius: 50px;
+            background: rgba(179, 0, 30, 0.08);
+            color: var(--primary-red, #b3001e);
+            border: 1px solid rgba(179, 0, 30, 0.2);
+            align-self: flex-start;
+        }
+
+        /* CLIENT CTA BANNER */
+        .client-cta-section {
+            background: linear-gradient(135deg, var(--primary-red, #b3001e) 0%, #800015 100%);
+            color: #ffffff;
+            padding: 70px 0;
+            text-align: center;
+        }
+
+        .client-cta-section h2 {
+            font-size: 2.3rem;
+            font-weight: 800;
+            margin-bottom: 16px;
+        }
+
+        .client-cta-section p {
+            font-size: 1.1rem;
+            opacity: 0.92;
+            max-width: 680px;
+            margin: 0 auto 30px auto;
+            line-height: 1.6;
+        }
+
+        @media (max-width: 1024px) {
+            .client-stats-grid, .industries-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .client-reviews-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 640px) {
+            .client-stats-grid, .industries-grid, .client-reviews-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* SCROLL REVEAL DOWN TO UP ANIMATION FOR CLIENT PAGE */
+        .section-title-wrapper {
+            opacity: 0;
+            transform: translateY(45px);
+            transition: opacity 0.85s cubic-bezier(0.16, 1, 0.3, 1), transform 0.85s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .section-title-wrapper.animate-in {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .client-review-card {
+            opacity: 0;
+            transform: translateY(70px);
+            transition: opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1), transform 0.75s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s ease, border-color 0.35s ease;
+        }
+
+        .client-review-card.animate-in {
+            opacity: 1 !important;
+            transform: translateY(0) !important;
+        }
+
+        .client-review-card.animate-in:hover {
+            transform: translateY(-6px) !important;
+        }
+
+        .stat-card {
+            opacity: 0;
+            transform: translateY(60px);
+            transition: opacity 0.85s cubic-bezier(0.16, 1, 0.3, 1), transform 0.85s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .client-stats-section.animate-in .stat-card:nth-child(1) { transition-delay: 0.10s; opacity: 1; transform: translateY(0); }
+        .client-stats-section.animate-in .stat-card:nth-child(2) { transition-delay: 0.25s; opacity: 1; transform: translateY(0); }
+        .client-stats-section.animate-in .stat-card:nth-child(3) { transition-delay: 0.40s; opacity: 1; transform: translateY(0); }
+        .client-stats-section.animate-in .stat-card:nth-child(4) { transition-delay: 0.55s; opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body>
+
+    <!-- TOP HEADER -->
+    <div class="top-header">
+        <div class="top-header-marquee-track">
+            <!-- SET 1 -->
+            <div class="top-header-marquee-content">
+                <div class="top-header-left-items">
+                    <div class="top-header-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <a href="tel:+918830766801">+91 8830766801</a>
+                    </div>
+                    <div class="top-header-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:shreeganeshengineering10@gmail.com">shreeganeshengineering10@gmail.com</a>
+                    </div>
+                </div>
+                <div class="top-header-socials">
+                    <a href="#" class="top-header-social" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="top-header-social" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://wa.me/918830766801" class="top-header-social" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+                <span class="top-header-divider">•</span>
+            </div>
+            <!-- SET 2 -->
+            <div class="top-header-marquee-content">
+                <div class="top-header-left-items">
+                    <div class="top-header-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <a href="tel:+918830766801">+91 8830766801</a>
+                    </div>
+                    <div class="top-header-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:shreeganeshengineering10@gmail.com">shreeganeshengineering10@gmail.com</a>
+                    </div>
+                </div>
+                <div class="top-header-socials">
+                    <a href="#" class="top-header-social" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="top-header-social" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://wa.me/918830766801" class="top-header-social" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+                <span class="top-header-divider">•</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN HEADER -->
+    <header class="main-header">
+        <nav class="container navbar">
+            <a href="index.html" class="logo-container">
+                <img src="assets/img/logo.png" alt="Shree Ganesh Engineering Logo" class="logo-img">
+                <div class="brand-text">
+                    <span class="brand-name">Shree Ganesh</span>
+                    <span class="brand-subtitle">Engineering</span>
+                </div>
+            </a>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li class="nav-item-dropdown">
+                    <a href="products.html" class="nav-link">Product <i class="fas fa-chevron-down dropdown-arrow"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="products.html?cat=manhole-cover"><i class="fas fa-circle-notch"></i> Stainless Steel Manhole Covers</a></li>
+                        <li><a href="products.html?cat=milk-pump"><i class="fas fa-cog"></i> SS Milk Dairy Pumps</a></li>
+                        <li><a href="products.html?cat=sight-glass"><i class="fas fa-eye"></i> Sight Glass &amp; Inline Sight Glass</a></li>
+                        <li><a href="products.html?cat=kf-reducer"><i class="fas fa-compress-arrows-alt"></i> KF Reducers &amp; Vacuum Reducers</a></li>
+                        <li><a href="products.html?cat=sight-glass-flange"><i class="fas fa-ring"></i> Sight Glass Flanges</a></li>
+                        <li><a href="products.html?cat=vacuum-flange"><i class="fas fa-border-all"></i> Stainless Steel Vacuum Flanges</a></li>
+                        <li><a href="products.html?cat=vacuum-fittings"><i class="fas fa-plug"></i> Vacuum Fittings &amp; Clamps</a></li>
+                        <li class="dropdown-divider"></li>
+                        <li class="dropdown-view-all"><a href="products.html?cat=all">View All Products <i class="fas fa-arrow-right"></i></a></li>
+                    </ul>
+                </li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="client.html" class="nav-link active">Client</a></li>
+                <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+            </ul>
+
+            <button class="nav-toggle" aria-label="Toggle Navigation Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- PAGE TITLE HEADER -->
+    <div class="page-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> &bull; <span>Client</span>
+            </div>
+            <h1>Our Clients Reviews</h1>
+        </div>
+    </div>
+
+
+
+
+
+    <!-- CLIENT REVIEWS / TESTIMONIALS SECTION -->
+    <section class="section-padding" style="background-color: #ffffff;">
+        <div class="container">
+            <div class="section-title-wrapper text-center">
+                <h2>Our Clients Reviews</h2>
+                <p class="section-subtitle">What our commercial partners say about our stainless steel engineering products.</p>
+            </div>
+
+            <div class="client-reviews-grid">
+                <!-- Review 1 -->
+                <div class="client-review-card">
+                    <div>
+                        <div class="review-header-info">
+                            <div class="client-avatar-circle">
+                                <i class="fas fa-user-tie"></i>
+                            </div>
+                            <div class="client-meta">
+                                <h4>Dairy Tech Solutions</h4>
+                                <p>Pune, Maharashtra</p>
+                            </div>
+                        </div>
+                        <div class="client-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="client-quote">"High-quality SS304 manhole covers with excellent airtight build and precise finish. Highly recommended for commercial plant installation!"</p>
+                    </div>
+                    <span class="client-badge-tag">SS Manhole Covers</span>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="client-review-card">
+                    <div>
+                        <div class="review-header-info">
+                            <div class="client-avatar-circle">
+                                <i class="fas fa-user-circle"></i>
+                            </div>
+                            <div class="client-meta">
+                                <h4>Vikas Dairy Cooperative</h4>
+                                <p>Satara, Maharashtra</p>
+                            </div>
+                        </div>
+                        <div class="client-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="client-quote">"Their SS milk dairy pumps run smoothly in our processing plant with zero vibration or maintenance issues over 3 years."</p>
+                    </div>
+                    <span class="client-badge-tag">SS Dairy Milk Pumps</span>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="client-review-card">
+                    <div>
+                        <div class="review-header-info">
+                            <div class="client-avatar-circle">
+                                <i class="fas fa-user-gear"></i>
+                            </div>
+                            <div class="client-meta">
+                                <h4>Fluid Dynamics &amp; Controls</h4>
+                                <p>Chinchwad, Pune</p>
+                            </div>
+                        </div>
+                        <div class="client-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="client-quote">"The vacuum KF flanges and reducers fit our apparatus perfectly with zero vacuum leakage during high-pressure testing."</p>
+                    </div>
+                    <span class="client-badge-tag">KF Vacuum Reducers</span>
+                </div>
+
+                <!-- Review 4 -->
+                <div class="client-review-card">
+                    <div>
+                        <div class="review-header-info">
+                            <div class="client-avatar-circle">
+                                <i class="fas fa-user-check"></i>
+                            </div>
+                            <div class="client-meta">
+                                <h4>AgroProcess Industries</h4>
+                                <p>Nashik, Maharashtra</p>
+                            </div>
+                        </div>
+                        <div class="client-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="client-quote">"Customized CNC stainless steel components exceeded all our expectations in dimensional precision and surface roughness."</p>
+                    </div>
+                    <span class="client-badge-tag">Custom CNC Machining</span>
+                </div>
+
+                <!-- Review 5 -->
+                <div class="client-review-card">
+                    <div>
+                        <div class="review-header-info">
+                            <div class="client-avatar-circle">
+                                <i class="fas fa-user-shield"></i>
+                            </div>
+                            <div class="client-meta">
+                                <h4>BulkStore Engineering</h4>
+                                <p>Kolhapur, Maharashtra</p>
+                            </div>
+                        </div>
+                        <div class="client-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="client-quote">"Excellent argon weld quality and no leakage issues after 2 years of continuous operation in heavy storage vessel tanks."</p>
+                    </div>
+                    <span class="client-badge-tag">Heavy Vessel Covers</span>
+                </div>
+
+                <!-- Review 6 -->
+                <div class="client-review-card">
+                    <div>
+                        <div class="review-header-info">
+                            <div class="client-avatar-circle">
+                                <i class="fas fa-user-astronaut"></i>
+                            </div>
+                            <div class="client-meta">
+                                <h4>Precision Vacuum Systems</h4>
+                                <p>Mumbai, Maharashtra</p>
+                            </div>
+                        </div>
+                        <div class="client-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="client-quote">"Quick turnaround time and prompt delivery of custom ISO-KF fittings. Shree Ganesh is our go-to engineering supplier!"</p>
+                    </div>
+                    <span class="client-badge-tag">Vacuum Adaptors</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CLIENT STATS COUNTER -->
+    <section class="client-stats-section">
+        <div class="container">
+            <div class="client-stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">500+</div>
+                    <div class="stat-label">Commercial Projects Completed</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">15+</div>
+                    <div class="stat-label">Years Industrial Experience</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">Helium &amp; Pressure Tested</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">98%</div>
+                    <div class="stat-label">Repeat Client Retention</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- FOOTER SECTION -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h4>Shree Ganesh</h4>
+                <p class="footer-about-text">Precision manufacturers and service providers of food-grade SS Manhole Covers, Dairy Pumps, KF vacuum fittings, and custom CNC machining solutions based in Pune since 2008.</p>
+                <div class="footer-social-links">
+                    <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://wa.me/918830766801" class="social-link" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="about.html"><i class="fas fa-angle-right"></i> Company Profile</a></li>
+                    <li><a href="products.html"><i class="fas fa-angle-right"></i> Our Products</a></li>
+                    <li><a href="gallery.html"><i class="fas fa-angle-right"></i> Photo Gallery</a></li>
+                    <li><a href="client.html"><i class="fas fa-angle-right"></i> Client Reviews</a></li>
+                    <li><a href="contact.html"><i class="fas fa-angle-right"></i> Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Contact Details</h4>
+                <ul class="footer-contact-info">
+                    <li>
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Shade No. 3, Baburao Industrial Estate, Serve No. 23/3/1, Pune - 411011, MH, India.</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-phone-alt"></i>
+                        <span>+91 8830766801</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-envelope"></i>
+                        <span><a href="mailto:shreeganeshengineering10@gmail.com">shreeganeshengineering10@gmail.com</a></span>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Quick Inquiry</h4>
+                <p style="font-size: 0.85rem; margin-bottom: 15px;">Send us a quick message to receive detailed product specifications.</p>
+                <form class="footer-form" action="contact.html">
+                    <input type="email" placeholder="Your Email Address" class="footer-input" required>
+                    <button type="submit" class="btn btn-primary" style="padding: 10px 20px; font-size: 0.85rem;">Send Inquiry <i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Footer Map Section -->
+        <div class="container footer-map-container">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d221488.4658769573!2d73.53454999453126!3d18.630673000000016!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2b9dd82861155%3A0x177e9eb530db8b02!2sShri%20Ganesh%20Engineering!5e1!3m2!1sen!2sin!4v1786362306260!5m2!1sen!2sin" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" aria-label="Shree Ganesh Engineering Google Maps Location"></iframe>
+        </div>
+
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Shree Ganesh Engineering. All Rights Reserved.</p>
+            <p>Developed By <a href="https://mindaxisinnovation.com" target="_blank" style="color: var(--accent-red);">MindAxis Innovation Pvt Ltd.</a></p>
+        </div>
+    </footer>
+
+    <!-- FLOATING QUICK ACTION BUTTONS -->
+    <div class="floating-quick-actions">
+        <a href="tel:+918830766801" class="floating-btn floating-call" aria-label="Call Us Now" title="Call Us Now">
+            <i class="fas fa-phone-volume"></i>
+        </a>
+        <a href="https://wa.me/918830766801?text=Hello%20Shree%20Ganesh%20Engineering%2C%20I%20am%20interested%20in%20your%20SS%20products." target="_blank" rel="noopener" class="floating-btn floating-whatsapp" aria-label="Chat on WhatsApp" title="Chat on WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- BACK TO TOP BUTTON -->
+    <button class="back-to-top" aria-label="Scroll Back to Top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- SCRIPTS -->
+    <script src="assets/js/common.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('animate-in');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+
+            document.querySelectorAll('.section-title-wrapper, .client-stats-section').forEach(el => {
+                observer.observe(el);
+            });
+
+            document.querySelectorAll('.client-review-card').forEach((card, index) => {
+                const delay = ((index % 3) * 0.15) + 0.05;
+                card.style.transitionDelay = `${delay}s`;
+                observer.observe(card);
+            });
+        });
+    </script>
+</body>
+</html>

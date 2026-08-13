@@ -20,7 +20,7 @@
                 <div class="top-header-left-items">
                     <div class="top-header-item">
                         <i class="fas fa-phone-alt"></i>
-                        <a href="tel:+918047835882">+91 8047835882</a>
+                        <a href="tel:+918830766801">+91 8830766801</a>
                     </div>
                     <div class="top-header-item">
                         <i class="fas fa-envelope"></i>
@@ -30,16 +30,16 @@
                 <div class="top-header-socials">
                     <a href="#" class="top-header-social" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
                     <a href="#" class="top-header-social" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-                    <a href="https://wa.me/919881729094" class="top-header-social" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://wa.me/918830766801" class="top-header-social" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
                 </div>
-                <span class="top-header-divider">•</span>
+                <span class="top-header-divider"></span>
             </div>
             <!-- SET 2 (DUPLICATE FOR SEAMLESS 100% INFINITE LOOP WITHOUT RESET JUMP ON MOBILE) -->
             <div class="top-header-marquee-content">
                 <div class="top-header-left-items">
                     <div class="top-header-item">
                         <i class="fas fa-phone-alt"></i>
-                        <a href="tel:+918047835882">+91 8047835882</a>
+                        <a href="tel:+918830766801">+91 8830766801</a>
                     </div>
                     <div class="top-header-item">
                         <i class="fas fa-envelope"></i>
@@ -49,9 +49,9 @@
                 <div class="top-header-socials">
                     <a href="#" class="top-header-social" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
                     <a href="#" class="top-header-social" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-                    <a href="https://wa.me/919881729094" class="top-header-social" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://wa.me/918830766801" class="top-header-social" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
                 </div>
-                <span class="top-header-divider">•</span>
+                <span class="top-header-divider"></span>
             </div>
         </div>
     </div>
@@ -69,10 +69,23 @@
             
             <ul class="nav-menu">
                 <li><a href="index.html" class="nav-link">Home</a></li>
-                <li><a href="about.html" class="nav-link">Profile</a></li>
-                <li><a href="products.html" class="nav-link active">Product</a></li>
-                <li><a href="gallery.html" class="nav-link">Photo</a></li>
-                <li><a href="index.html#reviews" class="nav-link">Client</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li class="nav-item-dropdown">
+                    <a href="products.html" class="nav-link active">Product <i class="fas fa-chevron-down dropdown-arrow"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="products.html?cat=manhole-cover"><i class="fas fa-circle-notch"></i> Stainless Steel Manhole Covers</a></li>
+                        <li><a href="products.html?cat=milk-pump"><i class="fas fa-cog"></i> SS Milk Dairy Pumps</a></li>
+                        <li><a href="products.html?cat=sight-glass"><i class="fas fa-eye"></i> Sight Glass &amp; Inline Sight Glass</a></li>
+                        <li><a href="products.html?cat=kf-reducer"><i class="fas fa-compress-arrows-alt"></i> KF Reducers &amp; Vacuum Reducers</a></li>
+                        <li><a href="products.html?cat=sight-glass-flange"><i class="fas fa-ring"></i> Sight Glass Flanges</a></li>
+                        <li><a href="products.html?cat=vacuum-flange"><i class="fas fa-border-all"></i> Stainless Steel Vacuum Flanges</a></li>
+                        <li><a href="products.html?cat=vacuum-fittings"><i class="fas fa-plug"></i> Vacuum Fittings &amp; Clamps</a></li>
+                        <li class="dropdown-divider"></li>
+                        <li class="dropdown-view-all"><a href="products.html?cat=all">View All Products <i class="fas fa-arrow-right"></i></a></li>
+                    </ul>
+                </li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="client.html" class="nav-link">Client</a></li>
                 <li><a href="contact.html" class="nav-link">Contact Us</a></li>
             </ul>
 
@@ -87,194 +100,1229 @@
     <!-- PAGE TITLE HEADER -->
     <div class="page-header">
         <div class="container">
-            <h1>Our Industrial Products</h1>
             <div class="breadcrumb">
-                <a href="index.html">Home</a> &bull; <span>Product</span>
+                <a href="index.html">Home</a> &bull; <span>Products</span>
             </div>
+            <h1>Our Products</h1>
         </div>
     </div>
 
-    <!-- PRODUCTS GRID -->
-    <section class="section-padding" style="background-color: var(--light-grey);">
+    <!-- PRODUCTS GRID SECTION -->
+    <section class="section-padding" style="background-color: #f8fafc; padding-top: 30px;">
         <div class="container">
-            <div class="section-title-wrapper text-center">
-                <h2>Product Catalog</h2>
-                <p class="section-subtitle">Food-grade sanitary fittings and custom engineering solutions</p>
+            <div class="section-title-wrapper text-center products-section-header" style="margin-bottom: 30px;">
+                <span class="badge" style="background-color: rgba(179, 0, 30, 0.08); color: var(--primary-red); padding: 6px 18px; border-radius: 20px; font-weight: 700; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.8px;">PRODUCT CATALOG</span>
+                <h2 id="selected-category-title" style="font-family: var(--font-heading); font-size: 1.85rem; font-weight: 700; color: #0f172a; margin-top: 10px; margin-bottom: 6px;">All Manufactured Products</h2>
+                <p class="section-subtitle" id="selected-category-count" style="font-size: 0.95rem; color: #64748b; font-weight: 500;">Showing 22 products in all categories</p>
             </div>
 
             <div class="products-grid">
-                <!-- Product 1: SS Milk Pump -->
-                <div class="product-card">
+                <!-- User Product 1: Vacuum KF center Ring -->
+                <div class="product-card" data-category="vacuum-fittings">
                     <div class="product-img-wrapper">
-                        <img src="assets/img/product_milk_pump.png" alt="Stainless Steel Milk Dairy Pump">
+                        <img src="assets/img/producat8.png" alt="Vacuum KF center Ring">
                     </div>
                     <div class="product-info">
-                        <span class="badge">Centrifugal Pump</span>
-                        <h3 class="product-title">Stainless Steel Milk Dairy Pump</h3>
-                        <p class="product-desc">Specifically designed for hygienic liquid handling in dairies, beverage processing, and food production plants. Offers tool-free casing dismantling for daily CIP cleaning.</p>
+                        <span class="badge">Vacuum Seal</span>
+                        <h3 class="product-title">Vacuum KF center Ring</h3>
+                        <p class="product-desc-short">Stainless steel centering ring with Viton O-ring for ISO-KF vacuum sealing.</p>
                         
-                        <table class="product-spec-table">
-                            <thead>
-                                <tr>
-                                    <th>Parameter</th>
-                                    <th>Specification</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr>
-                                    <td>Power Rating</td>
-                                    <td>0.5 HP, 1.5 HP, 3.0 HP available</td>
-                                </tr>
-                                <tr>
-                                    <td>Material Contact Parts</td>
-                                    <td>SS 304 / SS 316 Food-Grade</td>
-                                </tr>
-                                <tr>
-                                    <td>Inlet / Outlet Size</td>
-                                    <td>38mm / 38mm (SMS or TC Clamp connection)</td>
-                                </tr>
-                                <tr>
-                                    <td>Seal Type</td>
-                                    <td>Carbon / Ceramic Mechanical Seal</td>
-                                </tr>
-                            </tbody>
-                        </table>
+                        <div class="product-action">
+                            <span class="product-spec">Model: SGE-KF-CR</span>
+                            <a href="contact.html?product=vacuum-kf-center-ring" class="btn btn-primary" style="padding: 6px 14px; font-size: 0.8rem; border-radius: 6px;">View Details <i class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
 
-                        <div class="product-action" style="margin-top: 25px;">
+                    <!-- HOVER SPECS OVERLAY PANEL -->
+                    <div class="product-specs-overlay">
+                        <div>
+                            <h4 class="overlay-title">Vacuum KF center Ring</h4>
+                            <p class="overlay-desc">Precision stainless steel centering ring with high-temperature Viton / FKM O-ring for leak-tight ISO-KF vacuum flange sealing.</p>
+                            <table class="product-spec-table">
+                                <thead>
+                                    <tr>
+                                        <th>Parameter</th>
+                                        <th>Specification</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Flange Sizes</td>
+                                        <td>KF-10, KF-16, KF-25, KF-40, KF-50</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Material Inner Ring</td>
+                                        <td>SS 304 / SS 316L</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Elastomer O-Ring</td>
+                                        <td>Viton (FKM) / Silicone / NBR</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Vacuum Level</td>
+                                        <td>High Vacuum < 10?8 Torr</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #e2e8f0; padding-top: 10px;">
+                            <span style="font-size: 0.78rem; font-weight: 700; color: var(--primary-red);">Helium Tested</span>
+                            <a href="contact.html?product=vacuum-kf-center-ring" class="btn btn-primary" style="padding: 6px 14px; font-size: 0.8rem; border-radius: 6px;">View Details <i class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- User Product 2: Vacuum KF BSP male nipple -->
+                <div class="product-card" data-category="kf-reducer">
+                    <div class="product-img-wrapper">
+                        <img src="assets/img/producat7.png" alt="Vacuum KF BSP male nipple">
+                    </div>
+                    <div class="product-info">
+                        <span class="badge">Threaded Adapter</span>
+                        <h3 class="product-title">Vacuum KF BSP male nipple</h3>
+                        <p class="product-desc-short">CNC turned ISO-KF flange to BSP male threaded transition nipple adaptor.</p>
+                        
+                        <div class="product-action">
+                            <span class="product-spec">Model: SGE-KF-BSP</span>
+                            <a href="contact.html?product=vacuum-kf-bsp-male-nipple" class="btn btn-primary" style="padding: 6px 14px; font-size: 0.8rem; border-radius: 6px;">View Details <i class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- HOVER SPECS OVERLAY PANEL -->
+                    <div class="product-specs-overlay">
+                        <div>
+                            <h4 class="overlay-title">Vacuum KF BSP male nipple</h4>
+                            <p class="overlay-desc">Precision CNC turned ISO-KF flange to BSP male threaded transition nipple adaptor for vacuum gauges and pipework.</p>
+                            <table class="product-spec-table">
+                                <thead>
+                                    <tr>
+                                        <th>Parameter</th>
+                                        <th>Specification</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Flange Type</td>
+                                        <td>ISO-KF 16 / 25 / 40 / 50</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Male Thread</td>
+                                        <td>1/4", 3/8", 1/2", 3/4", 1" BSP Male</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Material Grade</td>
+                                        <td>SS 304 / SS 316L Stainless Steel</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Surface Finish</td>
+                                        <td>Fine Machined Mirror Polish</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #e2e8f0; padding-top: 10px;">
+                            <span style="font-size: 0.78rem; font-weight: 700; color: var(--primary-red);">CNC Precision</span>
+                            <a href="contact.html?product=vacuum-kf-bsp-male-nipple" class="btn btn-primary" style="padding: 6px 14px; font-size: 0.8rem; border-radius: 6px;">View Details <i class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- User Product 3: Paneer press machine -->
+                <div class="product-card" data-category="milk-pump">
+                    <div class="product-img-wrapper">
+                        <img src="assets/img/producat6.png" alt="Paneer press machine">
+                    </div>
+                    <div class="product-info">
+                        <span class="badge">Dairy Machinery</span>
+                        <h3 class="product-title">Paneer press machine</h3>
+                        <p class="product-desc-short">Commercial food-grade stainless steel paneer pressing machine with screw press.</p>
+                        
+                        <div class="product-action">
+                            <span class="product-spec">Model: SGE-PPM</span>
+                            <a href="contact.html?product=paneer-press-machine" class="btn btn-primary" style="padding: 6px 14px; font-size: 0.8rem; border-radius: 6px;">View Details <i class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- HOVER SPECS OVERLAY PANEL -->
+                    <div class="product-specs-overlay">
+                        <div>
+                            <h4 class="overlay-title">Paneer press machine</h4>
+                            <p class="overlay-desc">Heavy-duty commercial food-grade stainless steel paneer pressing machine engineered with perforated box mould and screw press mechanism.</p>
+                            <table class="product-spec-table">
+                                <thead>
+                                    <tr>
+                                        <th>Parameter</th>
+                                        <th>Specification</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Construction</td>
+                                        <td>100% Food-Grade SS 304 Sheet & Frame</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Operation Mode</td>
+                                        <td>Manual Screw Press / Pneumatic option</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Capacity</td>
+                                        <td>5 kg, 10 kg, 20 kg per batch</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Perforation Box</td>
+                                        <td>Heavy Gauge SS 304 Perforated Mould</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #e2e8f0; padding-top: 10px;">
+                            <span style="font-size: 0.78rem; font-weight: 700; color: var(--primary-red);">Dairy Grade</span>
+                            <a href="contact.html?product=paneer-press-machine" class="btn btn-primary" style="padding: 6px 14px; font-size: 0.8rem; border-radius: 6px;">View Details <i class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- User Product 4: Vacuum KF TEE -->
+                <div class="product-card" data-category="vacuum-fittings">
+                    <div class="product-img-wrapper">
+                        <img src="assets/img/producat5.png" alt="Vacuum KF TEE">
+                    </div>
+                    <div class="product-info">
+                        <span class="badge">3-Way Branch</span>
+                        <h3 class="product-title">Vacuum KF TEE</h3>
+                        <p class="product-desc-short">Sanitary SS 304 / 316L equal 3-way Vacuum KF TEE branch fitting.</p>
+                        
+                        <div class="product-action">
+                            <span class="product-spec">Model: SGE-KF-TEE</span>
+                            <a href="contact.html?product=vacuum-kf-tee" class="btn btn-primary" style="padding: 6px 14px; font-size: 0.8rem; border-radius: 6px;">View Details <i class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- HOVER SPECS OVERLAY PANEL -->
+                    <div class="product-specs-overlay">
+                        <div>
+                            <h4 class="overlay-title">Vacuum KF TEE</h4>
+                            <p class="overlay-desc">Sanitary SS 304 / 316L equal 3-way Vacuum KF TEE fitting for high vacuum line branching, pumping ports, and sensor installations.</p>
+                            <table class="product-spec-table">
+                                <thead>
+                                    <tr>
+                                        <th>Parameter</th>
+                                        <th>Specification</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Flange Size</td>
+                                        <td>KF-16, KF-25, KF-40, KF-50</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Material</td>
+                                        <td>SS 304L / SS 316L Vacuum Grade</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Vacuum Rating</td>
+                                        <td>10?8 mbar Ultra High Vacuum</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Polishing</td>
+                                        <td>Electropolished internal bore</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #e2e8f0; padding-top: 10px;">
+                            <span style="font-size: 0.78rem; font-weight: 700; color: var(--primary-red);">UHV Grade</span>
+                            <a href="contact.html?product=vacuum-kf-tee" class="btn btn-primary" style="padding: 6px 14px; font-size: 0.8rem; border-radius: 6px;">View Details <i class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- User Product 5: Vacuum KF flexible hose pipe -->
+                <div class="product-card" data-category="vacuum-fittings">
+                    <div class="product-img-wrapper">
+                        <img src="assets/img/producat4.png" alt="Vacuum KF flexible hose pipe">
+                    </div>
+                    <div class="product-info">
+                        <span class="badge">Flexible Hose</span>
+                        <h3 class="product-title">Vacuum KF flexible hose pipe</h3>
+                        <p class="product-desc-short">Corrugated stainless steel flexible vacuum hose with ISO-KF flanges.</p>
+                        
+                        <div class="product-action">
+                            <span class="product-spec">Model: SGE-KF-FHP</span>
+                            <a href="contact.html?product=vacuum-kf-flexible-hose-pipe" class="btn btn-primary" style="padding: 6px 14px; font-size: 0.8rem; border-radius: 6px;">View Details <i class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- HOVER SPECS OVERLAY PANEL -->
+                    <div class="product-specs-overlay">
+                        <div>
+                            <h4 class="overlay-title">Vacuum KF flexible hose pipe</h4>
+                            <p class="overlay-desc">Corrugated thin-wall stainless steel flexible vacuum hose line fitted with ISO-KF quick flanges for vibration damping and vacuum line routing.</p>
+                            <table class="product-spec-table">
+                                <thead>
+                                    <tr>
+                                        <th>Parameter</th>
+                                        <th>Specification</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Bellows Material</td>
+                                        <td>SS 316L Flexible Corrugated Bellows</td>
+                                    </tr>
+                                    <tr>
+                                        <td>End Fittings</td>
+                                        <td>ISO-KF 16 / 25 / 40 / 50 Flanges</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Standard Lengths</td>
+                                        <td>250 mm, 500 mm, 750 mm, 1000 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Baking Temperature</td>
+                                        <td>Up to 200°C</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #e2e8f0; padding-top: 10px;">
+                            <span style="font-size: 0.78rem; font-weight: 700; color: var(--primary-red);">Vibration Free</span>
+                            <a href="contact.html?product=vacuum-kf-flexible-hose-pipe" class="btn btn-primary" style="padding: 6px 14px; font-size: 0.8rem; border-radius: 6px;">View Details <i class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- User Product 6: Flange type sight with wiper assembly -->
+                <div class="product-card" data-category="sight-glass-flange">
+                    <div class="product-img-wrapper">
+                        <img src="assets/img/producat3.png" alt="Flange type sight with wiper assembly">
+                    </div>
+                    <div class="product-info">
+                        <span class="badge">Wiper Sight Glass</span>
+                        <h3 class="product-title">Flange type sight with wiper assembly</h3>
+                        <p class="product-desc-short">Pressure vessel flanged sight glass featuring a manual wiper assembly.</p>
+                        
+                        <div class="product-action">
+                            <span class="product-spec">Model: SGE-SGW</span>
+                            <a href="contact.html?product=flange-type-sight-glass-wiper" class="btn btn-primary" style="padding: 6px 14px; font-size: 0.8rem; border-radius: 6px;">View Details <i class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- HOVER SPECS OVERLAY PANEL -->
+                    <div class="product-specs-overlay">
+                        <div>
+                            <h4 class="overlay-title">Flange type sight with wiper assembly</h4>
+                            <p class="overlay-desc">Heavy-duty pressure vessel flanged sight glass featuring an integrated manual wiper assembly to clear vapor condensation and media splash.</p>
+                            <table class="product-spec-table">
+                                <thead>
+                                    <tr>
+                                        <th>Parameter</th>
+                                        <th>Specification</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Flange Standard</td>
+                                        <td>150mm NB ANSI / DIN Flange</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Glass Type</td>
+                                        <td>Tempered Borosilicate Glass Disc</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Wiper Blade</td>
+                                        <td>PTFE / Silicone Heat Resistant Blade</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Operating Temp</td>
+                                        <td>Up to 200°C / 16 Bar Pressure</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #e2e8f0; padding-top: 10px;">
+                            <span style="font-size: 0.78rem; font-weight: 700; color: var(--primary-red);">Clean View</span>
+                            <a href="contact.html?product=flange-type-sight-glass-wiper" class="btn btn-primary" style="padding: 6px 14px; font-size: 0.8rem; border-radius: 6px;">View Details <i class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- User Product 7: Vacuum KF fitting -->
+                <div class="product-card" data-category="vacuum-flange">
+                    <div class="product-img-wrapper">
+                        <img src="assets/img/producat2.png" alt="Vacuum KF fitting">
+                    </div>
+                    <div class="product-info">
+                        <span class="badge">Flange Component</span>
+                        <h3 class="product-title">Vacuum KF fitting</h3>
+                        <p class="product-desc-short">Stainless steel ISO-KF blank flanges, centering rings, and weld stubs.</p>
+                        
+                        <div class="product-action">
+                            <span class="product-spec">Model: SGE-KFF</span>
+                            <a href="contact.html?product=vacuum-kf-fitting" class="btn btn-primary" style="padding: 6px 14px; font-size: 0.8rem; border-radius: 6px;">View Details <i class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- HOVER SPECS OVERLAY PANEL -->
+                    <div class="product-specs-overlay">
+                        <div>
+                            <h4 class="overlay-title">Vacuum KF fitting</h4>
+                            <p class="overlay-desc">Precision turned stainless steel ISO-KF blank flanges, centering rings, and weld flange stubs for vacuum chamber integration.</p>
+                            <table class="product-spec-table">
+                                <thead>
+                                    <tr>
+                                        <th>Parameter</th>
+                                        <th>Specification</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Flange Standard</td>
+                                        <td>NW10, NW16, NW25, NW40, NW50</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Material Grade</td>
+                                        <td>SS 304 / SS 316L Solid Plate</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Surface Finish</td>
+                                        <td>Mirror Lathe Polish / Electropolish</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Leaktightness</td>
+                                        <td>< 1x10?? mbar l/s</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #e2e8f0; padding-top: 10px;">
+                            <span style="font-size: 0.78rem; font-weight: 700; color: var(--primary-red);">High Vacuum</span>
+                            <a href="contact.html?product=vacuum-kf-fitting" class="btn btn-primary" style="padding: 6px 14px; font-size: 0.8rem; border-radius: 6px;">View Details <i class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- User Product 8: Vacuum KF nipple -->
+                <div class="product-card" data-category="vacuum-fittings">
+                    <div class="product-img-wrapper">
+                        <img src="assets/img/producat1.png" alt="Vacuum KF nipple">
+                    </div>
+                    <div class="product-info">
+                        <span class="badge">Weld Stub</span>
+                        <h3 class="product-title">Vacuum KF nipple</h3>
+                        <p class="product-desc-short">Straight stainless steel ISO-KF flange weld stub nipple.</p>
+                        
+                        <div class="product-action">
+                            <span class="product-spec">Model: SGE-KFN</span>
+                            <a href="contact.html?product=vacuum-kf-nipple" class="btn btn-primary" style="padding: 6px 14px; font-size: 0.8rem; border-radius: 6px;">View Details <i class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- HOVER SPECS OVERLAY PANEL -->
+                    <div class="product-specs-overlay">
+                        <div>
+                            <h4 class="overlay-title">Vacuum KF nipple</h4>
+                            <p class="overlay-desc">Straight stainless steel ISO-KF flange weld stub nipple designed for seamless welding onto vacuum pipework and process vessels.</p>
+                            <table class="product-spec-table">
+                                <thead>
+                                    <tr>
+                                        <th>Parameter</th>
+                                        <th>Specification</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Flange Size</td>
+                                        <td>KF-16, KF-25, KF-40, KF-50</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Material Contact</td>
+                                        <td>SS 304 / SS 316L Vacuum Grade</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Pipe Outer Dia</td>
+                                        <td>19 mm, 25.4 mm, 38 mm, 50.8 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Fitting Type</td>
+                                        <td>Weld Stub / Half Nipple</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #e2e8f0; padding-top: 10px;">
+                            <span style="font-size: 0.78rem; font-weight: 700; color: var(--primary-red);">Weld Grade</span>
+                            <a href="contact.html?product=vacuum-kf-nipple" class="btn btn-primary" style="padding: 6px 14px; font-size: 0.8rem; border-radius: 6px;">View Details <i class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- User Product 9: SS Oblong Sight Glass -->
+                <div class="product-card" data-category="sight-glass">
+                    <div class="product-img-wrapper">
+                        <img src="assets/img/producat.png" alt="SS Oblong Sight Glass">
+                    </div>
+                    <div class="product-info">
+                        <span class="badge">Long Observation</span>
+                        <h3 class="product-title">SS Oblong Sight Glass</h3>
+                        <p class="product-desc-short">Oblong stainless steel sight glass port with multi-bolt clamping frame.</p>
+                        
+                        <div class="product-action">
+                            <span class="product-spec">Model: SGE-OSG</span>
+                            <a href="contact.html?product=ss-oblong-sight-glass" class="btn btn-primary" style="padding: 6px 14px; font-size: 0.8rem; border-radius: 6px;">View Details <i class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- HOVER SPECS OVERLAY PANEL -->
+                    <div class="product-specs-overlay">
+                        <div>
+                            <h4 class="overlay-title">SS Oblong Sight Glass</h4>
+                            <p class="overlay-desc">Heavy rectangular oblong stainless steel vessel sight glass port featuring heavy multi-bolt clamping frame for clear liquid level tracking.</p>
+                            <table class="product-spec-table">
+                                <thead>
+                                    <tr>
+                                        <th>Parameter</th>
+                                        <th>Specification</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>View Area Shape</td>
+                                        <td>Oblong / Rectangular Rounded Port</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Glass Material</td>
+                                        <td>High-Temp Borosilicate Sight Glass</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Frame Material</td>
+                                        <td>Solid Machined SS 304 / SS 316 Plate</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Clamping Screws</td>
+                                        <td>Multiple SS Allen Hex Bolts</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #e2e8f0; padding-top: 10px;">
+                            <span style="font-size: 0.78rem; font-weight: 700; color: var(--primary-red);">Level View</span>
+                            <a href="contact.html?product=ss-oblong-sight-glass" class="btn btn-primary" style="padding: 6px 14px; font-size: 0.8rem; border-radius: 6px;">View Details <i class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Photo Product 10: 0.5 HP Stainless Steel Milk Dairy Pump (photo1.png) -->
+                <div class="product-card" data-category="milk-pump">
+                    <div class="product-img-wrapper">
+                        <img src="assets/img/producat9.png" alt="0.5 HP Stainless Steel Milk Dairy Pump">
+                    </div>
+                    <div class="product-info">
+                        <span class="badge">Milk Pump</span>
+                        <h3 class="product-title">0.5 HP Stainless Steel Milk Dairy Pump</h3>
+                        <p class="product-desc-short">Hygienic centrifugal liquid handling pump for dairy milk transfer.</p>
+                        
+                        <div class="product-action">
                             <span class="product-spec">Model: SGE-MP05</span>
-                            <a href="contact.html?product=milk-pump" class="btn btn-primary" style="padding: 8px 18px; font-size: 0.85rem; border-radius: 6px;">Request Price</a>
+                            <a href="contact.html?product=milk-pump-05hp" class="btn btn-primary" style="padding: 6px 14px; font-size: 0.8rem; border-radius: 6px;">View Details <i class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- HOVER SPECS OVERLAY PANEL -->
+                    <div class="product-specs-overlay">
+                        <div>
+                            <h4 class="overlay-title">0.5 HP Stainless Steel Milk Dairy Pump</h4>
+                            <p class="overlay-desc">Hygienic centrifugal pump engineered for dairy milk transfer, liquid processing, and beverage plants. Quick dismantle CIP design.</p>
+                            <table class="product-spec-table">
+                                <thead>
+                                    <tr>
+                                        <th>Parameter</th>
+                                        <th>Specification</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Power Motor</td>
+                                        <td>0.5 HP Single/Three Phase</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Material Contact</td>
+                                        <td>SS 304 / SS 316 Food Grade</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Inlet/Outlet</td>
+                                        <td>38mm SMS / Tri-Clamp end</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Seal Type</td>
+                                        <td>Carbon / Ceramic Mechanical Seal</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #e2e8f0; padding-top: 10px;">
+                            <span style="font-size: 0.78rem; font-weight: 700; color: var(--primary-red);">Food Grade</span>
+                            <a href="contact.html?product=milk-pump-05hp" class="btn btn-primary" style="padding: 6px 14px; font-size: 0.8rem; border-radius: 6px;">View Details <i class="fas fa-eye"></i></a>
                         </div>
                     </div>
                 </div>
 
-                <!-- Product 2: SS Manhole Cover 5mm -->
-                <div class="product-card">
+                <!-- Photo Product 11: 5mm Stainless Steel Manhole Cover (photo2.png) -->
+                <div class="product-card" data-category="manhole-cover">
                     <div class="product-img-wrapper">
-                        <img src="assets/img/product_manhole_5mm.png" alt="5mm Stainless Steel Manhole Cover">
+                        <img src="assets/img/producat10.png" alt="5mm Stainless Steel Manhole Cover">
                     </div>
                     <div class="product-info">
-                        <span class="badge">Pressure Hatch</span>
-                        <h3 class="product-title">Stainless Steel Manhole Cover (5mm)</h3>
-                        <p class="product-desc">Round pressure manhole cover made from 5mm thick solid SS304 plate. Features a multi-clamp tightening mechanism suitable for medium pressure dairy tanks.</p>
+                        <span class="badge">Manhole Cover</span>
+                        <h3 class="product-title">5mm Stainless Steel Manhole Cover</h3>
+                        <p class="product-desc-short">Round pressure vessel manhole cover made from 5mm solid SS304 plate.</p>
                         
-                        <table class="product-spec-table">
-                            <thead>
-                                <tr>
-                                    <th>Parameter</th>
-                                    <th>Specification</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr>
-                                    <td>Plate Thickness</td>
-                                    <td>5 mm Solid SS Plate</td>
-                                </tr>
-                                <tr>
-                                    <td>Standard Diameters</td>
-                                    <td>300 mm, 400 mm, 500 mm, 600 mm</td>
-                                </tr>
-                                <tr>
-                                    <td>Gasket Material</td>
-                                    <td>EPDM / Silicone Food-Grade Gasket</td>
-                                </tr>
-                                <tr>
-                                    <td>Maximum Pressure</td>
-                                    <td>Up to 2.5 Bar</td>
-                                </tr>
-                            </tbody>
-                        </table>
+                        <div class="product-action">
+                            <span class="product-spec">Model: SGE-MC05</span>
+                            <a href="contact.html?product=manhole-5mm" class="btn btn-primary" style="padding: 6px 14px; font-size: 0.8rem; border-radius: 6px;">View Details <i class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
 
-                        <div class="product-action" style="margin-top: 25px;">
-                            <span class="product-spec">SS304 Plate</span>
-                            <a href="contact.html?product=manhole-5mm" class="btn btn-primary" style="padding: 8px 18px; font-size: 0.85rem; border-radius: 6px;">Request Price</a>
+                    <!-- HOVER SPECS OVERLAY PANEL -->
+                    <div class="product-specs-overlay">
+                        <div>
+                            <h4 class="overlay-title">5mm Stainless Steel Manhole Cover</h4>
+                            <p class="overlay-desc">Round pressure manhole cover made from 5mm thick solid SS304 plate with multi-clamp tightening mechanism for medium pressure tanks.</p>
+                            <table class="product-spec-table">
+                                <thead>
+                                    <tr>
+                                        <th>Parameter</th>
+                                        <th>Specification</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Plate Thickness</td>
+                                        <td>5 mm Solid SS Plate</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Standard Diameters</td>
+                                        <td>300 mm, 400 mm, 500 mm, 600 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Gasket Seal</td>
+                                        <td>EPDM / Silicone Food-Grade Gasket</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Maximum Pressure</td>
+                                        <td>Up to 2.5 Bar</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #e2e8f0; padding-top: 10px;">
+                            <span style="font-size: 0.78rem; font-weight: 700; color: var(--primary-red);">SS304 Plate</span>
+                            <a href="contact.html?product=manhole-5mm" class="btn btn-primary" style="padding: 6px 14px; font-size: 0.8rem; border-radius: 6px;">View Details <i class="fas fa-eye"></i></a>
                         </div>
                     </div>
                 </div>
 
-                <!-- Product 3: Elliptical Manhole with Sight Glass -->
-                <div class="product-card">
+                <!-- Photo Product 12: Sight Glass Flange Assembly (photo3.png) -->
+                <div class="product-card" data-category="sight-glass-flange">
                     <div class="product-img-wrapper">
-                        <img src="assets/img/photo8.png" alt="Elliptical Manhole with Sight Glass">
+                        <img src="assets/img/producat11.png" alt="Sight Glass Flange Assembly">
+                    </div>
+                    <div class="product-info">
+                        <span class="badge">Sight Glass</span>
+                        <h3 class="product-title">Sight Glass Flange Assembly</h3>
+                        <p class="product-desc-short">Flanged vessel sight glass window assembly with borosilicate glass.</p>
+                        
+                        <div class="product-action">
+                            <span class="product-spec">Model: SGE-SGF</span>
+                            <a href="contact.html?product=sight-glass-flange" class="btn btn-primary" style="padding: 6px 14px; font-size: 0.8rem; border-radius: 6px;">View Details <i class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- HOVER SPECS OVERLAY PANEL -->
+                    <div class="product-specs-overlay">
+                        <div>
+                            <h4 class="overlay-title">Sight Glass Flange Assembly</h4>
+                            <p class="overlay-desc">Flanged process vessel sight glass window assembly featuring toughened borosilicate glass disc and PTFE cushioning gaskets.</p>
+                            <table class="product-spec-table">
+                                <thead>
+                                    <tr>
+                                        <th>Parameter</th>
+                                        <th>Specification</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Flange Rating</td>
+                                        <td>150# ANSI / DIN PN16 Flange</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Glass Spec</td>
+                                        <td>Toughened Borosilicate Glass</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Body Material</td>
+                                        <td>SS 304 / SS 316 Forged Flange</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Temp Rating</td>
+                                        <td>Up to 220°C</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #e2e8f0; padding-top: 10px;">
+                            <span style="font-size: 0.78rem; font-weight: 700; color: var(--primary-red);">High Temp</span>
+                            <a href="contact.html?product=sight-glass-flange" class="btn btn-primary" style="padding: 6px 14px; font-size: 0.8rem; border-radius: 6px;">View Details <i class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Photo Product 13: KF Reducer Vacuum Fittings (photo4.png) -->
+                <div class="product-card" data-category="kf-reducer">
+                    <div class="product-img-wrapper">
+                        <img src="assets/img/producat13.png" alt="KF Reducer Vacuum Fittings">
+                    </div>
+                    <div class="product-info">
+                        <span class="badge">Vacuum Reducer</span>
+                        <h3 class="product-title">KF Reducer Vacuum Fittings</h3>
+                        <p class="product-desc-short">Stainless steel ISO-KF reducer vacuum fitting adapter for pipe size changes.</p>
+                        
+                        <div class="product-action">
+                            <span class="product-spec">Model: SGE-KFR</span>
+                            <a href="contact.html?product=kf-reducer-fitting" class="btn btn-primary" style="padding: 6px 14px; font-size: 0.8rem; border-radius: 6px;">View Details <i class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- HOVER SPECS OVERLAY PANEL -->
+                    <div class="product-specs-overlay">
+                        <div>
+                            <h4 class="overlay-title">KF Reducer Vacuum Fittings</h4>
+                            <p class="overlay-desc">Concentric turned stainless steel ISO-KF reducer vacuum fitting adapter connecting different KF quick-flange sizes.</p>
+                            <table class="product-spec-table">
+                                <thead>
+                                    <tr>
+                                        <th>Parameter</th>
+                                        <th>Specification</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Reducer Sizes</td>
+                                        <td>KF25-KF16, KF40-KF25, KF50-KF40</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Material Grade</td>
+                                        <td>SS 304L / SS 316L Stainless Steel</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Vacuum Level</td>
+                                        <td>10?8 Torr High Vacuum</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Internal Finish</td>
+                                        <td>Electropolished Smooth Bore</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #e2e8f0; padding-top: 10px;">
+                            <span style="font-size: 0.78rem; font-weight: 700; color: var(--primary-red);">Precision Reducer</span>
+                            <a href="contact.html?product=kf-reducer-fitting" class="btn btn-primary" style="padding: 6px 14px; font-size: 0.8rem; border-radius: 6px;">View Details <i class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Photo Product 14: Heavy Autoclave Vessel 11mm Cover (photo5.png) -->
+                <div class="product-card" data-category="manhole-cover">
+                    <div class="product-img-wrapper">
+                        <img src="assets/img/producat14.png" alt="Heavy Autoclave Vessel 11mm Cover">
+                    </div>
+                    <div class="product-info">
+                        <span class="badge">Heavy Hatch</span>
+                        <h3 class="product-title">Heavy Autoclave Vessel 11mm Cover</h3>
+                        <p class="product-desc-short">Heavy-duty 11mm thick pressure vessel cover with swing eye bolts.</p>
+                        
+                        <div class="product-action">
+                            <span class="product-spec">Model: SGE-MC11</span>
+                            <a href="contact.html?product=heavy-autoclave-cover" class="btn btn-primary" style="padding: 6px 14px; font-size: 0.8rem; border-radius: 6px;">View Details <i class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- HOVER SPECS OVERLAY PANEL -->
+                    <div class="product-specs-overlay">
+                        <div>
+                            <h4 class="overlay-title">Heavy Autoclave Vessel 11mm Cover</h4>
+                            <p class="overlay-desc">Ultra-rugged manhole structure utilizing 11mm thick solid plate flange and cover. Built for high-pressure autoclaves & boilers.</p>
+                            <table class="product-spec-table">
+                                <thead>
+                                    <tr>
+                                        <th>Parameter</th>
+                                        <th>Specification</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Plate Thickness</td>
+                                        <td>11 mm Solid SS Plate</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Locking Bolts</td>
+                                        <td>Swing-out eye bolts (SS304)</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Max Working Pressure</td>
+                                        <td>6.0 Bar</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Application</td>
+                                        <td>Autoclaves, Reactors, Boilers</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #e2e8f0; padding-top: 10px;">
+                            <span style="font-size: 0.78rem; font-weight: 700; color: var(--primary-red);">Heavy Pressure</span>
+                            <a href="contact.html?product=heavy-autoclave-cover" class="btn btn-primary" style="padding: 6px 14px; font-size: 0.8rem; border-radius: 6px;">View Details <i class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Photo Product 15: Elliptical Tank Manhole Cover (photo6.png) -->
+                <div class="product-card" data-category="manhole-cover">
+                    <div class="product-img-wrapper">
+                        <img src="assets/img/producat15.png" alt="Elliptical Tank Manhole Cover">
+                    </div>
+                    <div class="product-info">
+                        <span class="badge">Elliptical Hatch</span>
+                        <h3 class="product-title">Elliptical Tank Manhole Cover</h3>
+                        <p class="product-desc-short">Inward-opening elliptical tank hatch for dairy and beverage storage tanks.</p>
+                        
+                        <div class="product-action">
+                            <span class="product-spec">Model: SGE-EMC</span>
+                            <a href="contact.html?product=elliptical-manhole-cover" class="btn btn-primary" style="padding: 6px 14px; font-size: 0.8rem; border-radius: 6px;">View Details <i class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- HOVER SPECS OVERLAY PANEL -->
+                    <div class="product-specs-overlay">
+                        <div>
+                            <h4 class="overlay-title">Elliptical Tank Manhole Cover</h4>
+                            <p class="overlay-desc">Inward-opening elliptical stainless steel tank access cover for dairy silos, wine fermenters, and liquid storage tanks.</p>
+                            <table class="product-spec-table">
+                                <thead>
+                                    <tr>
+                                        <th>Parameter</th>
+                                        <th>Specification</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Dimensions</td>
+                                        <td>435 mm x 335 mm / 530 mm x 430 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Material</td>
+                                        <td>SS 304 / SS 316L Food Grade</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Seal Type</td>
+                                        <td>EPDM / Silicone Profile Gasket</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Clamping</td>
+                                        <td>Single Handwheel Arm Crossbar</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #e2e8f0; padding-top: 10px;">
+                            <span style="font-size: 0.78rem; font-weight: 700; color: var(--primary-red);">Inward Opening</span>
+                            <a href="contact.html?product=elliptical-manhole-cover" class="btn btn-primary" style="padding: 6px 14px; font-size: 0.8rem; border-radius: 6px;">View Details <i class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Photo Product 16: Sanitary Tri-Clamp Sight Glass (photo7.png) -->
+                <div class="product-card" data-category="sight-glass">
+                    <div class="product-img-wrapper">
+                        <img src="assets/img/producat16.png" alt="Sanitary Tri-Clamp Sight Glass">
+                    </div>
+                    <div class="product-info">
+                        <span class="badge">Inline Sight Glass</span>
+                        <h3 class="product-title">Sanitary Tri-Clamp Sight Glass</h3>
+                        <p class="product-desc-short">Inline tubular sanitary sight glass with quick tri-clamp connections.</p>
+                        
+                        <div class="product-action">
+                            <span class="product-spec">Model: SGE-TC-SG</span>
+                            <a href="contact.html?product=sanitary-triclamp-sight-glass" class="btn btn-primary" style="padding: 6px 14px; font-size: 0.8rem; border-radius: 6px;">View Details <i class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- HOVER SPECS OVERLAY PANEL -->
+                    <div class="product-specs-overlay">
+                        <div>
+                            <h4 class="overlay-title">Sanitary Tri-Clamp Sight Glass</h4>
+                            <p class="overlay-desc">Inline 360-degree tubular sight glass with sanitary tri-clamp ferrule ends for transparent liquid monitoring in dairy pipelines.</p>
+                            <table class="product-spec-table">
+                                <thead>
+                                    <tr>
+                                        <th>Parameter</th>
+                                        <th>Specification</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Clamp Sizes</td>
+                                        <td>1", 1.5", 2", 2.5", 3", 4" TC</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Glass Spec</td>
+                                        <td>Heavy Wall Borosilicate Tube</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Body Material</td>
+                                        <td>SS 304 / SS 316L Precision Machined</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Temp/Pressure</td>
+                                        <td>120°C / 10 Bar Max</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #e2e8f0; padding-top: 10px;">
+                            <span style="font-size: 0.78rem; font-weight: 700; color: var(--primary-red);">360° Vision</span>
+                            <a href="contact.html?product=sanitary-triclamp-sight-glass" class="btn btn-primary" style="padding: 6px 14px; font-size: 0.8rem; border-radius: 6px;">View Details <i class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Photo Product 17: Elliptical Manhole with Sight Glass (photo8.png) -->
+                <div class="product-card" data-category="manhole-cover">
+                    <div class="product-img-wrapper">
+                        <img src="assets/img/producat17.png" alt="Elliptical Manhole with Sight Glass">
                     </div>
                     <div class="product-info">
                         <span class="badge">Observation Cover</span>
                         <h3 class="product-title">Elliptical Manhole with Sight Glass</h3>
-                        <p class="product-desc">Perfect combination hatch allowing operators to observe the inside contents of the tank under operation through an integrated tempered borosilicate glass port.</p>
+                        <p class="product-desc-short">Elliptical tank hatch with integrated borosilicate sight glass window.</p>
                         
-                        <table class="product-spec-table">
-                            <thead>
-                                <tr>
-                                    <th>Parameter</th>
-                                    <th>Specification</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr>
-                                    <td>Dimensions</td>
-                                    <td>500 mm x 400 mm Elliptical</td>
-                                </tr>
-                                <tr>
-                                    <td>Sight Glass Dia</td>
-                                    <td>100 mm (Borosilicate glass window)</td>
-                                </tr>
-                                <tr>
-                                    <td>Clamping Screws</td>
-                                    <td>4x heavy-duty handwheels</td>
-                                </tr>
-                                <tr>
-                                    <td>Surface Finish</td>
-                                    <td>Mirror Polish Inside, Satin Outside</td>
-                                </tr>
-                            </tbody>
-                        </table>
+                        <div class="product-action">
+                            <span class="product-spec">Model: SGE-EMG</span>
+                            <a href="contact.html?product=elliptical-manhole-sightglass" class="btn btn-primary" style="padding: 6px 14px; font-size: 0.8rem; border-radius: 6px;">View Details <i class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
 
-                        <div class="product-action" style="margin-top: 25px;">
-                            <span class="product-spec">Dual Function</span>
-                            <a href="contact.html?product=elliptical-manhole" class="btn btn-primary" style="padding: 8px 18px; font-size: 0.85rem; border-radius: 6px;">Request Price</a>
+                    <!-- HOVER SPECS OVERLAY PANEL -->
+                    <div class="product-specs-overlay">
+                        <div>
+                            <h4 class="overlay-title">Elliptical Manhole with Sight Glass</h4>
+                            <p class="overlay-desc">Combination tank hatch allowing operators to observe inside tank contents through an integrated borosilicate glass window.</p>
+                            <table class="product-spec-table">
+                                <thead>
+                                    <tr>
+                                        <th>Parameter</th>
+                                        <th>Specification</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Dimensions</td>
+                                        <td>500 mm x 400 mm Elliptical</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Sight Glass Dia</td>
+                                        <td>100 mm Borosilicate Port</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Clamping Screws</td>
+                                        <td>4x heavy-duty handwheels</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Finish</td>
+                                        <td>Internal Mirror Polish</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #e2e8f0; padding-top: 10px;">
+                            <span style="font-size: 0.78rem; font-weight: 700; color: var(--primary-red);">Dual Function</span>
+                            <a href="contact.html?product=elliptical-manhole-sightglass" class="btn btn-primary" style="padding: 6px 14px; font-size: 0.8rem; border-radius: 6px;">View Details <i class="fas fa-eye"></i></a>
                         </div>
                     </div>
                 </div>
 
-                <!-- Product 4: SS 304 Heavy Manhole Cover 11mm -->
-                <div class="product-card">
+                <!-- Photo Product 18: Stainless Steel Centrifugal Milk Pump 2HP (photo11.png) -->
+                <div class="product-card" data-category="milk-pump">
                     <div class="product-img-wrapper">
-                        <img src="assets/img/product_manhole_11mm.png" alt="11mm Stainless Steel Manhole Cover">
+                        <img src="assets/img/producat18.png" alt="Stainless Steel Centrifugal Milk Pump 2HP">
                     </div>
                     <div class="product-info">
-                        <span class="badge">Heavy Vessel Hatch</span>
-                        <h3 class="product-title">Stainless Steel Manhole Cover (11mm)</h3>
-                        <p class="product-desc">Ultra-rugged manhole structure utilizing 11mm thick flange and cover plate. Engineered for high-temperature boilers, autoclave vessels, and chemical process tanks.</p>
+                        <span class="badge">Heavy Dairy Pump</span>
+                        <h3 class="product-title">Stainless Steel Centrifugal Milk Pump 2HP</h3>
+                        <p class="product-desc-short">High flow 2.0 HP hygienic sanitary milk pump for industrial dairy lines.</p>
                         
-                        <table class="product-spec-table">
-                            <thead>
-                                <tr>
-                                    <th>Parameter</th>
-                                    <th>Specification</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr>
-                                    <td>Plate Thickness</td>
-                                    <td>11 mm Solid Plate</td>
-                                </tr>
-                                <tr>
-                                    <td>Sizes Available</td>
-                                    <td>400 mm, 500 mm, 600 mm</td>
-                                </tr>
-                                <tr>
-                                    <td>Locking bolts</td>
-                                    <td>Swing-out eye bolts (SS304)</td>
-                                </tr>
-                                <tr>
-                                    <td>Maximum Pressure</td>
-                                    <td>Up to 6.0 Bar</td>
-                                </tr>
-                            </tbody>
-                        </table>
+                        <div class="product-action">
+                            <span class="product-spec">Model: SGE-MP20</span>
+                            <a href="contact.html?product=milk-pump-2hp" class="btn btn-primary" style="padding: 6px 14px; font-size: 0.8rem; border-radius: 6px;">View Details <i class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
 
-                        <div class="product-action" style="margin-top: 25px;">
-                            <span class="product-spec">High Pressure</span>
-                            <a href="contact.html?product=manhole-11mm" class="btn btn-primary" style="padding: 8px 18px; font-size: 0.85rem; border-radius: 6px;">Request Price</a>
+                    <!-- HOVER SPECS OVERLAY PANEL -->
+                    <div class="product-specs-overlay">
+                        <div>
+                            <h4 class="overlay-title">Stainless Steel Centrifugal Milk Pump 2HP</h4>
+                            <p class="overlay-desc">Industrial 2.0 HP heavy-duty centrifugal milk pump with enclosed SS316 impeller for bulk milk transfer and CIP systems.</p>
+                            <table class="product-spec-table">
+                                <thead>
+                                    <tr>
+                                        <th>Parameter</th>
+                                        <th>Specification</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Motor Capacity</td>
+                                        <td>2.0 HP Three Phase 2900 RPM</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Flow Rate</td>
+                                        <td>10,000 to 15,000 Litres/Hour</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Head Distance</td>
+                                        <td>Up to 24 Meters</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Material Grade</td>
+                                        <td>SS 316L Contact Parts</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #e2e8f0; padding-top: 10px;">
+                            <span style="font-size: 0.78rem; font-weight: 700; color: var(--primary-red);">High Capacity</span>
+                            <a href="contact.html?product=milk-pump-2hp" class="btn btn-primary" style="padding: 6px 14px; font-size: 0.8rem; border-radius: 6px;">View Details <i class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Photo Product 19: High Pressure Vacuum Flange Assembly (photo12.png) -->
+                <div class="product-card" data-category="vacuum-flange">
+                    <div class="product-img-wrapper">
+                        <img src="assets/img/producat19.png" alt="High Pressure Vacuum Flange Assembly">
+                    </div>
+                    <div class="product-info">
+                        <span class="badge">Vacuum Flange</span>
+                        <h3 class="product-title">High Pressure Vacuum Flange Assembly</h3>
+                        <p class="product-desc-short">Precision turned ISO-KF & CF vacuum flange connection set for chambers.</p>
+                        
+                        <div class="product-action">
+                            <span class="product-spec">Model: SGE-VFA</span>
+                            <a href="contact.html?product=vacuum-flange-assembly" class="btn btn-primary" style="padding: 6px 14px; font-size: 0.8rem; border-radius: 6px;">View Details <i class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- HOVER SPECS OVERLAY PANEL -->
+                    <div class="product-specs-overlay">
+                        <div>
+                            <h4 class="overlay-title">High Pressure Vacuum Flange Assembly</h4>
+                            <p class="overlay-desc">Precision CNC turned stainless steel ISO-KF & CF vacuum flange connection set for high vacuum chamber port sealing.</p>
+                            <table class="product-spec-table">
+                                <thead>
+                                    <tr>
+                                        <th>Parameter</th>
+                                        <th>Specification</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Flange Standards</td>
+                                        <td>NW16, NW25, NW40, NW50 ISO-KF</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Material</td>
+                                        <td>SS 304 / SS 316L Solid Plate</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Leaktightness</td>
+                                        <td>Helium Leak Rate < 1x10?? mbar l/s</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Baking Temp</td>
+                                        <td>Up to 150°C (Viton O-Ring)</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #e2e8f0; padding-top: 10px;">
+                            <span style="font-size: 0.78rem; font-weight: 700; color: var(--primary-red);">Helium Tested</span>
+                            <a href="contact.html?product=vacuum-flange-assembly" class="btn btn-primary" style="padding: 6px 14px; font-size: 0.8rem; border-radius: 6px;">View Details <i class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Photo Product 20: SS Vacuum Pipe Fitting Clamps Set (photo13.png) -->
+                <div class="product-card" data-category="vacuum-fittings">
+                    <div class="product-img-wrapper">
+                        <img src="assets/img/producat20.png" alt="SS Vacuum Pipe Fitting Clamps Set">
+                    </div>
+                    <div class="product-info">
+                        <span class="badge">Clamp Set</span>
+                        <h3 class="product-title">SS Vacuum Pipe Fitting Clamps Set</h3>
+                        <p class="product-desc-short">Aluminum & SS quick release hinged clamp set for ISO-KF vacuum lines.</p>
+                        
+                        <div class="product-action">
+                            <span class="product-spec">Model: SGE-VCS</span>
+                            <a href="contact.html?product=vacuum-clamps-set" class="btn btn-primary" style="padding: 6px 14px; font-size: 0.8rem; border-radius: 6px;">View Details <i class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- HOVER SPECS OVERLAY PANEL -->
+                    <div class="product-specs-overlay">
+                        <div>
+                            <h4 class="overlay-title">SS Vacuum Pipe Fitting Clamps Set</h4>
+                            <p class="overlay-desc">Comprehensive set of quick-release hinged aluminum clamps and stainless steel centering rings for modular laboratory vacuum line assemblies.</p>
+                            <table class="product-spec-table">
+                                <thead>
+                                    <tr>
+                                        <th>Parameter</th>
+                                        <th>Specification</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Clamp Sizes</td>
+                                        <td>KF-10, KF-16, KF-25, KF-40, KF-50</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Clamp Body</td>
+                                        <td>Anodized Cast Aluminum / SS304</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Fastener</td>
+                                        <td>Ergonomic Wing Nut Bolt</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Application</td>
+                                        <td>High Vacuum Lines & Pumps</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #e2e8f0; padding-top: 10px;">
+                            <span style="font-size: 0.78rem; font-weight: 700; color: var(--primary-red);">Complete Set</span>
+                            <a href="contact.html?product=vacuum-clamps-set" class="btn btn-primary" style="padding: 6px 14px; font-size: 0.8rem; border-radius: 6px;">View Details <i class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Photo Product 21: ISO-KF Quick Release Flange Clamp (photo14.png) -->
+                <div class="product-card" data-category="vacuum-fittings">
+                    <div class="product-img-wrapper">
+                        <img src="assets/img/producat21.png" alt="ISO-KF Quick Release Flange Clamp">
+                    </div>
+                    <div class="product-info">
+                        <span class="badge">Quick Clamp</span>
+                        <h3 class="product-title">ISO-KF Quick Release Flange Clamp</h3>
+                        <p class="product-desc-short">Hinged aluminum quick release flange clamp for ISO-KF vacuum lines.</p>
+                        
+                        <div class="product-action">
+                            <span class="product-spec">Model: SGE-KFC</span>
+                            <a href="contact.html?product=isokf-quick-clamp" class="btn btn-primary" style="padding: 6px 14px; font-size: 0.8rem; border-radius: 6px;">View Details <i class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- HOVER SPECS OVERLAY PANEL -->
+                    <div class="product-specs-overlay">
+                        <div>
+                            <h4 class="overlay-title">ISO-KF Quick Release Flange Clamp</h4>
+                            <p class="overlay-desc">Precision hinged aluminum quick release clamp for tool-free assembly and dismantling of ISO-KF vacuum flange joints.</p>
+                            <table class="product-spec-table">
+                                <thead>
+                                    <tr>
+                                        <th>Parameter</th>
+                                        <th>Specification</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Flange Size</td>
+                                        <td>KF-16 / KF-25 / KF-40 / KF-50</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Clamp Material</td>
+                                        <td>Die-Cast Anodized Aluminum</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Tightening Bolt</td>
+                                        <td>Stainless Steel SS304 Wing Screw</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Features</td>
+                                        <td>Uniform 360° Compression Seal</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #e2e8f0; padding-top: 10px;">
+                            <span style="font-size: 0.78rem; font-weight: 700; color: var(--primary-red);">Quick Release</span>
+                            <a href="contact.html?product=isokf-quick-clamp" class="btn btn-primary" style="padding: 6px 14px; font-size: 0.8rem; border-radius: 6px;">View Details <i class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Photo Product 22: SS Industrial Pressure Vessel Hatch (photo.png) -->
+                <div class="product-card" data-category="manhole-cover">
+                    <div class="product-img-wrapper">
+                        <img src="assets/img/producat14.png" alt="Stainless Steel Industrial Pressure Vessel Hatch">
+                    </div>
+                    <div class="product-info">
+                        <span class="badge">Vessel Hatch</span>
+                        <h3 class="product-title">Stainless Steel Industrial Pressure Vessel Hatch</h3>
+                        <p class="product-desc-short">Industrial round pressure vessel hatch with neck flange and multi-screw clamp.</p>
+                        
+                        <div class="product-action">
+                            <span class="product-spec">Model: SGE-PVH</span>
+                            <a href="contact.html?product=pressure-vessel-hatch" class="btn btn-primary" style="padding: 6px 14px; font-size: 0.8rem; border-radius: 6px;">View Details <i class="fas fa-eye"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- HOVER SPECS OVERLAY PANEL -->
+                    <div class="product-specs-overlay">
+                        <div>
+                            <h4 class="overlay-title">Stainless Steel Industrial Pressure Vessel Hatch</h4>
+                            <p class="overlay-desc">Heavy industrial round tank hatch manufactured with high-gauge SS304 collar neck and multi-screw clamping lid for process reactors.</p>
+                            <table class="product-spec-table">
+                                <thead>
+                                    <tr>
+                                        <th>Parameter</th>
+                                        <th>Specification</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Neck Height</td>
+                                        <td>100 mm / 150 mm SS Collar Neck</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Hatch Diameter</td>
+                                        <td>450 mm / 500 mm / 600 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Plate Thickness</td>
+                                        <td>6 mm - 10 mm Solid Plate</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Pressure Rating</td>
+                                        <td>Up to 4.0 Bar</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #e2e8f0; padding-top: 10px;">
+                            <span style="font-size: 0.78rem; font-weight: 700; color: var(--primary-red);">Industrial Grade</span>
+                            <a href="contact.html?product=pressure-vessel-hatch" class="btn btn-primary" style="padding: 6px 14px; font-size: 0.8rem; border-radius: 6px;">View Details <i class="fas fa-eye"></i></a>
                         </div>
                     </div>
                 </div>
@@ -291,7 +1339,7 @@
                 <div class="footer-social-links">
                     <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
                     <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-                    <a href="https://wa.me/919881729094" class="social-link" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://wa.me/918830766801" class="social-link" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
                 </div>
             </div>
             
@@ -301,7 +1349,7 @@
                     <li><a href="about.html"><i class="fas fa-angle-right"></i> Company Profile</a></li>
                     <li><a href="products.html"><i class="fas fa-angle-right"></i> Our Products</a></li>
                     <li><a href="gallery.html"><i class="fas fa-angle-right"></i> Photo Gallery</a></li>
-                    <li><a href="index.html#reviews"><i class="fas fa-angle-right"></i> Client Reviews</a></li>
+                    <li><a href="client.html"><i class="fas fa-angle-right"></i> Client Reviews</a></li>
                     <li><a href="contact.html"><i class="fas fa-angle-right"></i> Contact Us</a></li>
                 </ul>
             </div>
@@ -315,7 +1363,7 @@
                     </li>
                     <li>
                         <i class="fas fa-phone-alt"></i>
-                        <span>+91 8047835882<br>+91 9881729094</span>
+                        <span>+91 8830766801</span>
                     </li>
                     <li>
                         <i class="fas fa-envelope"></i>
@@ -347,10 +1395,10 @@
 
     <!-- FLOATING QUICK ACTION BUTTONS (WHATSAPP & PHONE CALL) -->
     <div class="floating-quick-actions">
-        <a href="tel:+918047835882" class="floating-btn floating-call" aria-label="Call Us Now" title="Call Us Now">
-            <i class="fas fa-phone-alt"></i>
+        <a href="tel:+918830766801" class="floating-btn floating-call" aria-label="Call Us Now" title="Call Us Now">
+            <i class="fas fa-phone-volume"></i>
         </a>
-        <a href="https://wa.me/918047835882?text=Hello%20Shree%20Ganesh%20Engineering%2C%20I%20am%20interested%20in%20your%20SS%20products." target="_blank" rel="noopener" class="floating-btn floating-whatsapp" aria-label="Chat on WhatsApp" title="Chat on WhatsApp">
+        <a href="https://wa.me/918830766801?text=Hello%20Shree%20Ganesh%20Engineering%2C%20I%20am%20interested%20in%20your%20SS%20products." target="_blank" rel="noopener" class="floating-btn floating-whatsapp" aria-label="Chat on WhatsApp" title="Chat on WhatsApp">
             <i class="fab fa-whatsapp"></i>
         </a>
     </div>

@@ -161,25 +161,41 @@ document.addEventListener('DOMContentLoaded', () => {
         };
     }
 
-    // 3. PRODUCTS MARQUEE — JS Auto-Scroll + Button Control
+    // 3. PRODUCTS MARQUEE — JS Auto-Scroll + Touch Swiping + Mouse Dragging
     const marqueeWrapper = document.querySelector('.products-marquee-wrapper');
     const marqueePrev    = document.getElementById('marqueePrev');
     const marqueeNext    = document.getElementById('marqueeNext');
 
     if (marqueeWrapper) {
-        const SPEED      = 0.8;   // px per frame
+        const SPEED      = 1.2;   // px per frame
         const CARD_STEP  = 350;   // px per button click
         let   autoScroll = true;
+        let   currentScroll = 0;
         let   rafId      = null;
+        let   resumeTimer = null;
+        let   isDragging  = false;
+        let   startX      = 0;
+        let   scrollLeftStart = 0;
+        let   hasDragged  = false;
+
+        const pauseAndDelayResume = (delayMs = 3500) => {
+            autoScroll = false;
+            clearTimeout(resumeTimer);
+            resumeTimer = setTimeout(() => {
+                if (!isDragging) autoScroll = true;
+            }, delayMs);
+        };
 
         const tick = () => {
-            if (autoScroll) {
-                marqueeWrapper.scrollLeft += SPEED;
-                // Seamless loop: when we reach halfway (the duplicate set) reset to 0
+            if (autoScroll && !isDragging) {
+                currentScroll += SPEED;
                 const half = marqueeWrapper.scrollWidth / 2;
-                if (marqueeWrapper.scrollLeft >= half) {
-                    marqueeWrapper.scrollLeft = 0;
+                if (half > 0 && currentScroll >= half) {
+                    currentScroll = 0;
                 }
+                marqueeWrapper.scrollLeft = currentScroll;
+            } else {
+                currentScroll = marqueeWrapper.scrollLeft;
             }
             rafId = requestAnimationFrame(tick);
         };
@@ -188,50 +204,81 @@ document.addEventListener('DOMContentLoaded', () => {
 
         // Pause auto-scroll on hover
         marqueeWrapper.addEventListener('mouseenter', () => { autoScroll = false; });
-        marqueeWrapper.addEventListener('mouseleave', () => { autoScroll = true;  });
+        marqueeWrapper.addEventListener('mouseleave', () => { 
+            if (!isDragging) autoScroll = true; 
+        });
 
-        // Button clicks — smooth scroll by one card, then resume after 2s
-        let resumeTimer = null;
-        const buttonScroll = (dir) => {
+        // Touch & Mouse Drag Handlers
+        const startDrag = (e) => {
+            isDragging = true;
+            hasDragged = false;
             autoScroll = false;
+            marqueeWrapper.classList.add('is-dragging');
+            startX = (e.touches ? e.touches[0].pageX : e.pageX) - marqueeWrapper.offsetLeft;
+            scrollLeftStart = marqueeWrapper.scrollLeft;
+        };
+
+        const moveDrag = (e) => {
+            if (!isDragging) return;
+            const x = (e.touches ? e.touches[0].pageX : e.pageX) - marqueeWrapper.offsetLeft;
+            const walk = (x - startX);
+            if (Math.abs(walk) > 6) {
+                hasDragged = true;
+            }
+            let targetScroll = scrollLeftStart - walk;
+            const half = marqueeWrapper.scrollWidth / 2;
+            if (half > 0) {
+                if (targetScroll >= half) targetScroll -= half;
+                if (targetScroll < 0) targetScroll += half;
+            }
+            marqueeWrapper.scrollLeft = targetScroll;
+        };
+
+        const stopDrag = () => {
+            if (!isDragging) return;
+            isDragging = false;
+            marqueeWrapper.classList.remove('is-dragging');
+            pauseAndDelayResume(4000);
+        };
+
+        // Touch Listeners for mobile/tablet horizontal swiping
+        marqueeWrapper.addEventListener('touchstart', startDrag, { passive: true });
+        marqueeWrapper.addEventListener('touchmove', moveDrag, { passive: true });
+        marqueeWrapper.addEventListener('touchend', stopDrag);
+        marqueeWrapper.addEventListener('touchcancel', stopDrag);
+
+        // Mouse Drag Listeners for desktop horizontal dragging
+        marqueeWrapper.addEventListener('mousedown', startDrag);
+        window.addEventListener('mousemove', moveDrag);
+        window.addEventListener('mouseup', stopDrag);
+
+
+
+        // Button clicks — smooth scroll by one card
+        const buttonScroll = (dir) => {
+            pauseAndDelayResume(3000);
             const half = marqueeWrapper.scrollWidth / 2;
             let target = marqueeWrapper.scrollLeft + dir * CARD_STEP;
-            // Wrap around for infinite loop
-            if (target >= half) target -= half;
-            if (target < 0) target += half;
+            if (half > 0) {
+                if (target >= half) target -= half;
+                if (target < 0) target += half;
+            }
             marqueeWrapper.scrollTo({ left: target, behavior: 'smooth' });
-            clearTimeout(resumeTimer);
-            resumeTimer = setTimeout(() => { autoScroll = true; }, 2000);
         };
 
         marqueePrev?.addEventListener('click', () => buttonScroll(-1));
         marqueeNext?.addEventListener('click', () => buttonScroll(1));
 
-        // 4. MOBILE TAP-TO-REVEAL for product detail overlay
-        // Touch devices have no :hover, so the "Hover for details" card would
-        // otherwise be permanently hidden on phones. Tapping a card now toggles it.
-        const isTouchDevice = window.matchMedia('(hover: none)').matches || window.innerWidth <= 768;
-        if (isTouchDevice) {
-            const productCards = marqueeWrapper.querySelectorAll('.product-card');
-            productCards.forEach(card => {
-                const hint = card.querySelector('.product-hover-hint');
-                if (hint) hint.innerHTML = '<i class="fas fa-info-circle"></i> Tap for details';
-
-                card.addEventListener('click', (e) => {
-                    // Let the "Details" link inside the overlay navigate normally
-                    if (e.target.closest('.overlay-link-btn')) return;
-
-                    const alreadyOpen = card.classList.contains('tapped');
-                    productCards.forEach(c => c.classList.remove('tapped'));
-                    if (!alreadyOpen) {
-                        card.classList.add('tapped');
-                        autoScroll = false;
-                        clearTimeout(resumeTimer);
-                        resumeTimer = setTimeout(() => { autoScroll = true; }, 4000);
-                    }
-                });
+        // 4. PREVENT LINK CLICK ONLY WHEN DRAGGING MARQUEE
+        const productCards = marqueeWrapper.querySelectorAll('.product-card');
+        productCards.forEach(card => {
+            card.addEventListener('click', (e) => {
+                if (hasDragged) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                }
             });
-        }
+        });
     }
 
     // 5. HERO BACKGROUND CROSSFADE SLIDER - SEAMLESS ZERO-FLASH SLIDE TRANSITION (background1.png -> background2.png -> background3.png)

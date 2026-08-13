@@ -20,7 +20,7 @@
                 <div class="top-header-left-items">
                     <div class="top-header-item">
                         <i class="fas fa-phone-alt"></i>
-                        <a href="tel:+918047835882">+91 8047835882</a>
+                        <a href="tel:+918830766801">+91 8830766801</a>
                     </div>
                     <div class="top-header-item">
                         <i class="fas fa-envelope"></i>
@@ -30,7 +30,7 @@
                 <div class="top-header-socials">
                     <a href="#" class="top-header-social" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
                     <a href="#" class="top-header-social" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-                    <a href="https://wa.me/919881729094" class="top-header-social" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://wa.me/918830766801" class="top-header-social" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
                 </div>
                 <span class="top-header-divider">•</span>
             </div>
@@ -39,7 +39,7 @@
                 <div class="top-header-left-items">
                     <div class="top-header-item">
                         <i class="fas fa-phone-alt"></i>
-                        <a href="tel:+918047835882">+91 8047835882</a>
+                        <a href="tel:+918830766801">+91 8830766801</a>
                     </div>
                     <div class="top-header-item">
                         <i class="fas fa-envelope"></i>
@@ -49,7 +49,7 @@
                 <div class="top-header-socials">
                     <a href="#" class="top-header-social" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
                     <a href="#" class="top-header-social" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-                    <a href="https://wa.me/919881729094" class="top-header-social" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://wa.me/918830766801" class="top-header-social" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
                 </div>
                 <span class="top-header-divider">•</span>
             </div>
@@ -69,10 +69,23 @@
             
             <ul class="nav-menu">
                 <li><a href="index.html" class="nav-link">Home</a></li>
-                <li><a href="about.html" class="nav-link">Profile</a></li>
-                <li><a href="products.html" class="nav-link">Product</a></li>
-                <li><a href="gallery.html" class="nav-link active">Photo</a></li>
-                <li><a href="index.html#reviews" class="nav-link">Client</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li class="nav-item-dropdown">
+                    <a href="products.html" class="nav-link">Product <i class="fas fa-chevron-down dropdown-arrow"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="products.html?cat=manhole-cover"><i class="fas fa-circle-notch"></i> Stainless Steel Manhole Covers</a></li>
+                        <li><a href="products.html?cat=milk-pump"><i class="fas fa-cog"></i> SS Milk Dairy Pumps</a></li>
+                        <li><a href="products.html?cat=sight-glass"><i class="fas fa-eye"></i> Sight Glass &amp; Inline Sight Glass</a></li>
+                        <li><a href="products.html?cat=kf-reducer"><i class="fas fa-compress-arrows-alt"></i> KF Reducers &amp; Vacuum Reducers</a></li>
+                        <li><a href="products.html?cat=sight-glass-flange"><i class="fas fa-ring"></i> Sight Glass Flanges</a></li>
+                        <li><a href="products.html?cat=vacuum-flange"><i class="fas fa-border-all"></i> Stainless Steel Vacuum Flanges</a></li>
+                        <li><a href="products.html?cat=vacuum-fittings"><i class="fas fa-plug"></i> Vacuum Fittings &amp; Clamps</a></li>
+                        <li class="dropdown-divider"></li>
+                        <li class="dropdown-view-all"><a href="products.html?cat=all">View All Products <i class="fas fa-arrow-right"></i></a></li>
+                    </ul>
+                </li>
+                <li><a href="gallery.html" class="nav-link active">Gallery</a></li>
+                <li><a href="client.html" class="nav-link">Client</a></li>
                 <li><a href="contact.html" class="nav-link">Contact Us</a></li>
             </ul>
 
@@ -87,101 +100,247 @@
     <!-- PAGE TITLE HEADER -->
     <div class="page-header">
         <div class="container">
-            <h1>Photo Gallery</h1>
             <div class="breadcrumb">
-                <a href="index.html">Home</a> &bull; <span>Photo</span>
+                <a href="index.html">Home</a> &bull; <span>Gallery</span>
             </div>
+            <h1>Photo Gallery</h1>
         </div>
     </div>
 
-    <!-- GALLERY SECTION -->
+    <!-- PINTEREST STYLE MASONRY GALLERY SECTION -->
     <section class="section-padding" style="background-color: var(--white);">
         <div class="container">
             <div class="section-title-wrapper text-center">
-                <h2>Product & Fabrication Gallery</h2>
+                <h2>Product &amp; Fabrication Gallery</h2>
                 <p class="section-subtitle">Real photos of our finished stainless steel products and machining work.</p>
             </div>
 
-            <div class="gallery-grid">
-                <!-- Item 1 -->
-                <div class="gallery-item">
-                    <img src="assets/img/product_milk_pump.png" alt="SS Milk Dairy Pump 0.5 HP">
-                    <div class="gallery-overlay">
-                        <i class="fas fa-search-plus" style="font-size: 1.8rem; margin-bottom: 8px;"></i>
-                        <h4>SS Milk Dairy Pump</h4>
-                        <p>Hygienic Centrifugal Design</p>
+            <div class="pinterest-gallery-grid">
+                <!-- Card 1 -->
+                <div class="pinterest-card">
+                    <img src="assets/img/photo1.png" alt="0.5 HP Stainless Steel Milk Dairy Pump" loading="lazy">
+                    <div class="pinterest-overlay">
+                        <h3 class="pinterest-title">0.5 HP Stainless Steel Milk Dairy Pump</h3>
                     </div>
                 </div>
 
-                <!-- Item 2 -->
-                <div class="gallery-item">
-                    <img src="assets/img/product_manhole_5mm.png" alt="5mm SS Manhole Cover">
-                    <div class="gallery-overlay">
-                        <i class="fas fa-search-plus" style="font-size: 1.8rem; margin-bottom: 8px;"></i>
-                        <h4>5mm Manhole Cover</h4>
-                        <p>Round Pressure Type</p>
+                <!-- Card 2 -->
+                <div class="pinterest-card">
+                    <img src="assets/img/photo2.png" alt="5mm Stainless Steel Manhole Cover" loading="lazy">
+                    <div class="pinterest-overlay">
+                        <h3 class="pinterest-title">5mm Stainless Steel Manhole Cover</h3>
                     </div>
                 </div>
 
-                <!-- Item 3 -->
-                <div class="gallery-item">
-                    <img src="assets/img/photo6.png" alt="Elliptical Manhole Cover">
-                    <div class="gallery-overlay">
-                        <i class="fas fa-search-plus" style="font-size: 1.8rem; margin-bottom: 8px;"></i>
-                        <h4>Elliptical Manhole</h4>
-                        <p>With Sight Glass Window</p>
+                <!-- Card 3 -->
+                <div class="pinterest-card">
+                    <img src="assets/img/producat1.png" alt="Sanitary Stainless Steel Valve" loading="lazy">
+                    <div class="pinterest-overlay">
+                        <h3 class="pinterest-title">Sanitary Stainless Steel Valve</h3>
                     </div>
                 </div>
 
-                <!-- Item 4 -->
-                <div class="gallery-item">
-                    <img src="assets/img/product_manhole_11mm.png" alt="11mm SS Manhole Cover">
-                    <div class="gallery-overlay">
-                        <i class="fas fa-search-plus" style="font-size: 1.8rem; margin-bottom: 8px;"></i>
-                        <h4>11mm Manhole Cover</h4>
-                        <p>Heavy Autoclave Grade</p>
+                <!-- Card 4 -->
+                <div class="pinterest-card">
+                    <img src="assets/img/photo3.png" alt="Sight Glass Flange Assembly" loading="lazy">
+                    <div class="pinterest-overlay">
+                        <h3 class="pinterest-title">Sight Glass Flange Assembly</h3>
                     </div>
                 </div>
 
-                <!-- Item 5 -->
-                <div class="gallery-item">
-                    <img src="assets/img/product_sight_glass.png" alt="SS304 Manhole Assembly">
-                    <div class="gallery-overlay">
-                        <i class="fas fa-search-plus" style="font-size: 1.8rem; margin-bottom: 8px;"></i>
-                        <h4>SS304 Manhole Cover</h4>
-                        <p>Sanitary Storage Vessel Cover</p>
+                <!-- Card 5 -->
+                <div class="pinterest-card">
+                    <img src="assets/img/producat2.png" alt="Vacuum KF Fitting" loading="lazy">
+                    <div class="pinterest-overlay">
+                        <h3 class="pinterest-title">Vacuum KF Fitting</h3>
                     </div>
                 </div>
 
-                <!-- Item 6 -->
-                <div class="gallery-item">
-                    <img src="assets/img/product_vacuum_fittings.png" alt="KF Vacuum Flange & Fittings">
-                    <div class="gallery-overlay">
-                        <i class="fas fa-search-plus" style="font-size: 1.8rem; margin-bottom: 8px;"></i>
-                        <h4>KF Vacuum Reducers</h4>
-                        <p>High-Vacuum Components</p>
+                <!-- Card 6 -->
+                <div class="pinterest-card">
+                    <img src="assets/img/photo4.png" alt="KF Reducer Vacuum Fittings" loading="lazy">
+                    <div class="pinterest-overlay">
+                        <h3 class="pinterest-title">KF Reducer Vacuum Fittings</h3>
                     </div>
                 </div>
 
-                <!-- Item 7 -->
-                <div class="gallery-item">
-                    <img src="assets/img/gallery_cnc_milling.png" alt="Precision Metal Fabrication Workshop">
-                    <div class="gallery-overlay">
-                        <i class="fas fa-search-plus" style="font-size: 1.8rem; margin-bottom: 8px;"></i>
-                        <h4>CNC Milling Works</h4>
-                        <p>Machining Shop Floor</p>
+                <!-- Card 7 -->
+                <div class="pinterest-card">
+                    <img src="assets/img/producat3.png" alt="Wiper Sight Glass Assembly" loading="lazy">
+                    <div class="pinterest-overlay">
+                        <h3 class="pinterest-title">Wiper Sight Glass Assembly</h3>
                     </div>
                 </div>
 
-                <!-- Item 8 -->
-                <div class="gallery-item">
-                    <img src="assets/img/gallery_quality_control.png" alt="Quality Inspection Setup">
-                    <div class="gallery-overlay">
-                        <i class="fas fa-search-plus" style="font-size: 1.8rem; margin-bottom: 8px;"></i>
-                        <h4>Quality Control</h4>
-                        <p>Dimensional Tolerance Check</p>
+                <!-- Card 8 -->
+                <div class="pinterest-card">
+                    <img src="assets/img/photo5.png" alt="Heavy Autoclave Vessel 11mm Cover" loading="lazy">
+                    <div class="pinterest-overlay">
+                        <h3 class="pinterest-title">Heavy Autoclave Vessel 11mm Cover</h3>
                     </div>
                 </div>
+
+                <!-- Card 9 -->
+                <div class="pinterest-card">
+                    <img src="assets/img/producat4.png" alt="Tri-Clamp Stainless Steel Fitting" loading="lazy">
+                    <div class="pinterest-overlay">
+                        <h3 class="pinterest-title">Tri-Clamp Stainless Steel Fitting</h3>
+                    </div>
+                </div>
+
+                <!-- Card 10 -->
+                <div class="pinterest-card">
+                    <img src="assets/img/photo6.png" alt="Elliptical Tank Manhole Cover" loading="lazy">
+                    <div class="pinterest-overlay">
+                        <h3 class="pinterest-title">Elliptical Tank Manhole Cover</h3>
+                    </div>
+                </div>
+
+                <!-- Card 11 -->
+                <div class="pinterest-card">
+                    <img src="assets/img/producat5.png" alt="Heavy Duty Industrial Flange" loading="lazy">
+                    <div class="pinterest-overlay">
+                        <h3 class="pinterest-title">Heavy Duty Industrial Flange</h3>
+                    </div>
+                </div>
+
+                <!-- Card 12 -->
+                <div class="pinterest-card">
+                    <img src="assets/img/photo7.png" alt="Sanitary Tri-Clamp Sight Glass" loading="lazy">
+                    <div class="pinterest-overlay">
+                        <h3 class="pinterest-title">Sanitary Tri-Clamp Sight Glass</h3>
+                    </div>
+                </div>
+
+                <!-- Card 13 -->
+                <div class="pinterest-card">
+                    <img src="assets/img/producat6.png" alt="Sanitary Pipe Coupling" loading="lazy">
+                    <div class="pinterest-overlay">
+                        <h3 class="pinterest-title">Sanitary Pipe Coupling</h3>
+                    </div>
+                </div>
+
+                <!-- Card 14 -->
+                <div class="pinterest-card">
+                    <img src="assets/img/photo8.png" alt="Elliptical Manhole with Sight Glass" loading="lazy">
+                    <div class="pinterest-overlay">
+                        <h3 class="pinterest-title">Elliptical Manhole with Sight Glass</h3>
+                    </div>
+                </div>
+
+                <!-- Card 15 -->
+                <div class="pinterest-card">
+                    <img src="assets/img/producat7.png" alt="High Pressure SS Valve" loading="lazy">
+                    <div class="pinterest-overlay">
+                        <h3 class="pinterest-title">High Pressure SS Valve</h3>
+                    </div>
+                </div>
+
+                <!-- Card 16 -->
+                <div class="pinterest-card">
+                    <img src="assets/img/producat8.png" alt="SS Dairy Pipe Connector" loading="lazy">
+                    <div class="pinterest-overlay">
+                        <h3 class="pinterest-title">SS Dairy Pipe Connector</h3>
+                    </div>
+                </div>
+
+                <!-- Card 17 -->
+                <div class="pinterest-card">
+                    <img src="assets/img/producat9.png" alt="3.0 HP High Flow Milk Dairy Pump" loading="lazy">
+                    <div class="pinterest-overlay">
+                        <h3 class="pinterest-title">3.0 HP High Flow Milk Dairy Pump</h3>
+                    </div>
+                </div>
+
+                <!-- Card 18 -->
+                <div class="pinterest-card">
+                    <img src="assets/img/producat10.png" alt="Sanitary Tank Manhole Cover" loading="lazy">
+                    <div class="pinterest-overlay">
+                        <h3 class="pinterest-title">Sanitary Tank Manhole Cover</h3>
+                    </div>
+                </div>
+
+                <!-- Card 19 -->
+                <div class="pinterest-card">
+                    <img src="assets/img/producat11.png" alt="Sight Glass Flow Indicator" loading="lazy">
+                    <div class="pinterest-overlay">
+                        <h3 class="pinterest-title">Sight Glass Flow Indicator</h3>
+                    </div>
+                </div>
+
+                <!-- Card 20 -->
+                <div class="pinterest-card">
+                    <img src="assets/img/producat13.png" alt="Precision Vacuum Reducer" loading="lazy">
+                    <div class="pinterest-overlay">
+                        <h3 class="pinterest-title">Precision Vacuum Reducer</h3>
+                    </div>
+                </div>
+
+                <!-- Card 21 -->
+                <div class="pinterest-card">
+                    <img src="assets/img/producat14.png" alt="Heavy Pressure Vessel Hatch Cover" loading="lazy">
+                    <div class="pinterest-overlay">
+                        <h3 class="pinterest-title">Heavy Pressure Vessel Hatch Cover</h3>
+                    </div>
+                </div>
+
+                <!-- Card 22 -->
+                <div class="pinterest-card">
+                    <img src="assets/img/producat15.png" alt="Oval Tank Access Cover" loading="lazy">
+                    <div class="pinterest-overlay">
+                        <h3 class="pinterest-title">Oval Tank Access Cover</h3>
+                    </div>
+                </div>
+
+                <!-- Card 23 -->
+                <div class="pinterest-card">
+                    <img src="assets/img/producat16.png" alt="Inline Sanitary Sight Glass" loading="lazy">
+                    <div class="pinterest-overlay">
+                        <h3 class="pinterest-title">Inline Sanitary Sight Glass</h3>
+                    </div>
+                </div>
+
+                <!-- Card 24 -->
+                <div class="pinterest-card">
+                    <img src="assets/img/producat17.png" alt="Stainless Steel Circular Flange" loading="lazy">
+                    <div class="pinterest-overlay">
+                        <h3 class="pinterest-title">Stainless Steel Circular Flange</h3>
+                    </div>
+                </div>
+
+                <!-- Card 25 -->
+                <div class="pinterest-card">
+                    <img src="assets/img/producat18.png" alt="ISO-KF Vacuum Adaptor" loading="lazy">
+                    <div class="pinterest-overlay">
+                        <h3 class="pinterest-title">ISO-KF Vacuum Adaptor</h3>
+                    </div>
+                </div>
+
+                <!-- Card 26 -->
+                <div class="pinterest-card">
+                    <img src="assets/img/producat19.png" alt="Sanitary Clamp Connection" loading="lazy">
+                    <div class="pinterest-overlay">
+                        <h3 class="pinterest-title">Sanitary Clamp Connection</h3>
+                    </div>
+                </div>
+
+                <!-- Card 27 -->
+                <div class="pinterest-card">
+                    <img src="assets/img/producat20.png" alt="High Pressure Sight Glass Assembly" loading="lazy">
+                    <div class="pinterest-overlay">
+                        <h3 class="pinterest-title">High Pressure Sight Glass Assembly</h3>
+                    </div>
+                </div>
+
+                <!-- Card 28 -->
+                <div class="pinterest-card">
+                    <img src="assets/img/producat21.png" alt="Stainless Steel Vacuum Seal Flange" loading="lazy">
+                    <div class="pinterest-overlay">
+                        <h3 class="pinterest-title">Stainless Steel Vacuum Seal Flange</h3>
+                    </div>
+                </div>
+
+
             </div>
         </div>
     </section>
@@ -204,7 +363,7 @@
                 <div class="footer-social-links">
                     <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
                     <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-                    <a href="https://wa.me/919881729094" class="social-link" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://wa.me/918830766801" class="social-link" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
                 </div>
             </div>
             
@@ -214,7 +373,7 @@
                     <li><a href="about.html"><i class="fas fa-angle-right"></i> Company Profile</a></li>
                     <li><a href="products.html"><i class="fas fa-angle-right"></i> Our Products</a></li>
                     <li><a href="gallery.html"><i class="fas fa-angle-right"></i> Photo Gallery</a></li>
-                    <li><a href="index.html#reviews"><i class="fas fa-angle-right"></i> Client Reviews</a></li>
+                    <li><a href="client.html"><i class="fas fa-angle-right"></i> Client Reviews</a></li>
                     <li><a href="contact.html"><i class="fas fa-angle-right"></i> Contact Us</a></li>
                 </ul>
             </div>
@@ -228,7 +387,7 @@
                     </li>
                     <li>
                         <i class="fas fa-phone-alt"></i>
-                        <span>+91 8047835882<br>+91 9881729094</span>
+                        <span>+91 8830766801</span>
                     </li>
                     <li>
                         <i class="fas fa-envelope"></i>
@@ -260,10 +419,10 @@
 
     <!-- FLOATING QUICK ACTION BUTTONS (WHATSAPP & PHONE CALL) -->
     <div class="floating-quick-actions">
-        <a href="tel:+918047835882" class="floating-btn floating-call" aria-label="Call Us Now" title="Call Us Now">
-            <i class="fas fa-phone-alt"></i>
+        <a href="tel:+918830766801" class="floating-btn floating-call" aria-label="Call Us Now" title="Call Us Now">
+            <i class="fas fa-phone-volume"></i>
         </a>
-        <a href="https://wa.me/918047835882?text=Hello%20Shree%20Ganesh%20Engineering%2C%20I%20am%20interested%20in%20your%20SS%20products." target="_blank" rel="noopener" class="floating-btn floating-whatsapp" aria-label="Chat on WhatsApp" title="Chat on WhatsApp">
+        <a href="https://wa.me/918830766801?text=Hello%20Shree%20Ganesh%20Engineering%2C%20I%20am%20interested%20in%20your%20SS%20products." target="_blank" rel="noopener" class="floating-btn floating-whatsapp" aria-label="Chat on WhatsApp" title="Chat on WhatsApp">
             <i class="fab fa-whatsapp"></i>
         </a>
     </div>
@@ -278,5 +437,3 @@
     <script src="assets/js/gallery.js"></script>
 </body>
 </html>
-
-
